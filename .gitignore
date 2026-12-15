@@ -1,0 +1,12 @@
+.DS_Store
+.tmp/
+node_modules/
+screenshots/
+qa/
+test-results/
+playwright-report/
+*.log
+.env
+.env.*
+!.env.example
+
