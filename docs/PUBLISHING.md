@@ -1,6 +1,6 @@
 # Публикация лендинга
 
-Репозиторий: <https://github.com/tsybindev/ross-chocolate-landing> (сейчас приватный).
+Репозиторий: <https://github.com/tsybindev/ross-chocolate-landing> (публичный, GitHub Pages уже включён).
 Сайт полностью статический: для публикации не нужны сборка, Node.js или серверный код.
 
 ## Что отдавать на хостинг
@@ -23,8 +23,8 @@ sitemap.xml
 
 На бесплатном тарифе GitHub Pages работает только для публичных репозиториев (для приватных — на платных тарифах/в организации).
 
-1. Сделать репозиторий публичным: **Settings → General → Danger Zone → Change repository visibility → Make public** (или оставить приватным, если тариф позволяет Pages).
-2. **Settings → Pages → Build and deployment**:
+1. Репозиторий уже публичный (**Settings → General → Danger Zone → Change repository visibility**).
+2. **Settings → Pages → Build and deployment** (уже настроено: `main`, `/ (root)`):
    - Source: **Deploy from a branch**;
    - Branch: **main**, folder: **/ (root)**;
    - Save.
