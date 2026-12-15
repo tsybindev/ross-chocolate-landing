@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Семейная мастерская Росс — новогодние наборы шоколада</title>
+  <meta name="description" content="Девять новогодних наборов из бельгийского шоколада ручной работы: шары, фигурки, медали, орехи и ягоды. От 330 ₽. Заказ в сообществе ВКонтакте.">
+  <meta name="theme-color" content="#190b06">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/favicon.svg">
+
+  <!-- Open Graph / соцсети -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Семейная мастерская Росс">
+  <meta property="og:title" content="Семейная мастерская Росс — новогодние наборы шоколада ручной работы">
+  <meta property="og:description" content="Шоколад, в котором живёт Новый год. Девять наборов ручной работы из бельгийского шоколада — от мини-подарка за 330 ₽ до большого семейного сета за 1150 ₽.">
+  <meta property="og:image" content="assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Семейная мастерская Росс — новогодние наборы шоколада ручной работы">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Семейная мастерская Росс — новогодние наборы шоколада">
+  <meta name="twitter:description" content="Девять новогодних наборов из бельгийского шоколада ручной работы. От 330 ₽. Заказ в сообществе ВКонтакте.">
+  <meta name="twitter:image" content="assets/og-cover.jpg">
+
+  <!-- Шрифты и стили -->
+  <link rel="preload" href="assets/fonts/cormorant-garamond-normal-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-normal-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cormorant-garamond-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    document.documentElement.classList.add('js');
+    window.setTimeout(function () {
+      document.documentElement.classList.add('is-loaded');
+    }, 1200);
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <!-- Прогресс скролла -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Шапка -->
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="Семейная мастерская Росс — на главную">
+        <img class="brand__mark" src="assets/logo-mark.svg" alt="" width="52" height="52">
+        <span class="brand__text">
+          <span class="brand__eyebrow">Семейная мастерская</span>
+          <span class="brand__name">Росс</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a class="site-nav__link" href="#sets">Наборы</a>
+        <a class="site-nav__link" href="#ingredients">Начинки</a>
+        <a class="site-nav__link" href="#how">Как заказать</a>
+        <a class="site-nav__link" href="#faq">Вопросы</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="btn btn--berry header-vk" href="https://vk.ru/club243371037" target="_blank" rel="noopener">
+          <span>Написать в VK</span>
+          <img src="assets/icons/vk.svg" alt="" width="18" height="18">
+        </a>
+        <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-controls="mobile-menu" aria-expanded="false">
+          <img src="assets/icons/menu.svg" alt="" width="22" height="22">
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Мобильное меню -->
+  <dialog class="mobile-menu" id="mobile-menu" aria-labelledby="mobile-menu-title">
+    <div class="mobile-menu__inner">
+      <div class="mobile-menu__top">
+        <a class="brand" href="#top" data-menu-link aria-label="Семейная мастерская Росс — на главную">
+          <img class="brand__mark" src="assets/logo-mark.svg" alt="" width="52" height="52">
+          <span class="brand__text">
+            <span class="brand__eyebrow">Семейная мастерская</span>
+            <span class="brand__name" id="mobile-menu-title">Росс</span>
+          </span>
+        </a>
+        <button class="mobile-menu__close" type="button" data-menu-close aria-label="Закрыть меню">
+          <img src="assets/icons/close.svg" alt="" width="20" height="20">
+        </button>
+      </div>
+
+      <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+        <a class="mobile-menu__link" href="#sets" data-menu-link><span>01</span>Наборы</a>
+        <a class="mobile-menu__link" href="#ingredients" data-menu-link><span>02</span>Начинки</a>
+        <a class="mobile-menu__link" href="#how" data-menu-link><span>03</span>Как заказать</a>
+        <a class="mobile-menu__link" href="#faq" data-menu-link><span>04</span>Вопросы</a>
+      </nav>
+
+      <div class="mobile-menu__footer">
+        <a class="btn btn--gold" href="https://vk.ru/club243371037" target="_blank" rel="noopener">
+          <span>Написать в VK</span>
+          <img src="assets/icons/vk.svg" alt="" width="18" height="18">
+        </a>
+        <p class="mobile-menu__note">Новый год 2027 · ручная работа<br>Ответим в сообщениях сообщества ВКонтакте.</p>
+      </div>
+      <img class="mobile-menu__mascot" src="assets/mascot.svg" alt="" width="150" height="180">
+    </div>
+  </dialog>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true">
+        <img class="hero__ornament hero__ornament--one" src="assets/icons/snowflake.svg" alt="" width="54" height="54">
+        <img class="hero__ornament hero__ornament--two" src="assets/icons/star.svg" alt="" width="30" height="30">
+        <img class="hero__ornament hero__ornament--three" src="assets/icons/snowflake.svg" alt="" width="42" height="42">
+      </div>
+      <canvas id="snow-canvas" class="hero__snow" aria-hidden="true"></canvas>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Новый год 2027 · ручная работа</p>
+          <h1 class="hero__title" id="hero-title">
+            <span class="hero__line"><span>Шоколад,</span></span>
+            <span class="hero__line"><span>в котором живёт</span></span>
+            <span class="hero__line"><span><em>Новый год</em></span></span>
+          </h1>
+          <p class="hero__lead">
+            Девять наборов из <strong>бельгийского шоколада</strong>: шары, фигурки, медали и ягнёнок — символ года. Всё сделано и упаковано вручную в нашей семейной мастерской.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--gold" href="#sets">
+              <span>Выбрать набор</span>
+              <img class="btn__arrow" src="assets/icons/arrow-down.svg" alt="" width="18" height="18">
+            </a>
+            <a class="btn btn--ghost" href="https://vk.ru/club243371037" target="_blank" rel="noopener">
+              <span>Написать в VK</span>
+              <img src="assets/icons/vk.svg" alt="" width="18" height="18">
+            </a>
+          </div>
+          <ul class="hero__facts" aria-label="Коротко о мастерской">
+            <li><strong>9</strong><span>наборов<br>ручной работы</span></li>
+            <li><strong>от 330 ₽</strong><span>цена<br>за набор</span></li>
+            <li><strong>вручную</strong><span>отливка, декор<br>и упаковка</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__stage" id="hero-stage">
+            <picture>
+              <source type="image/webp" srcset="assets/images/prazdnichnyj-set-480.webp 480w, assets/images/prazdnichnyj-set-800.webp 800w, assets/images/prazdnichnyj-set-1280.webp 1280w" sizes="(max-width: 900px) 74vw, 460px">
+              <img class="hero__fallback" src="assets/images/prazdnichnyj-set-800.jpg" srcset="assets/images/prazdnichnyj-set-800.jpg 800w, assets/images/prazdnichnyj-set-1280.jpg 1280w" sizes="(max-width: 900px) 74vw, 460px" alt="" width="800" height="600" fetchpriority="high" decoding="async">
+            </picture>
+            <canvas id="hero-canvas" class="hero__canvas" aria-hidden="true"></canvas>
+          </div>
+          <div class="hero__seal" aria-hidden="true"><span>ручная<br>работа</span></div>
+          <p class="hero__stage-caption">Шоколадный ёлочный шар ручной работы</p>
+        </div>
+      </div>
+
+      <a class="hero__scroll" href="#about"><span></span>Листайте — дальше слаще</a>
+    </section>
+
+    <!-- ================= БЕГУЩАЯ СТРОКА ================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <ul class="marquee__group">
+          <li><span>Ручная работа</span><img src="assets/icons/star.svg" alt="" width="16" height="16"></li>
+          <li><span>Бельгийский шоколад</span><img src="assets/icons/star.svg" alt="" width="16" height="16"></li>
+          <li><span>Орехи и ягоды</span><img src="assets/icons/star.svg" alt="" width="16" height="16"></li>
+          <li><span>Свежий гранат</span><img src="assets/icons/star.svg" alt="" width="16" height="16"></li>
+          <li><span>9 новогодних наборов</span><img src="assets/icons/star.svg" alt="" width="16" height="16"></li>
+          <li><span>От 330 ₽</span><img src="assets/icons/star.svg" alt="" width="16" height="16"></li>
+          <li><span>Ягнёнок — символ года</span><img src="assets/icons/star.svg" alt="" width="16" height="16"></li>
+          <li><span>Сделано с теплом</span><img src="assets/icons/star.svg" alt="" width="16" height="16"></li>
+          <li><span>Новый год 2027</span><img src="assets/icons/star.svg" alt="" width="16" height="16"></li>
+        </ul>
+        <ul class="marquee__group">
+          <li><span>Ручная работа</span><img src="assets/icons/star.svg" alt="" width="16" height="16"></li>
+          <li><span>Бельгийский шоколад</span><img src="assets/icons/star.svg" alt="" width="16" height="16"></li>
+          <li><span>Орехи и ягоды</span><img src="assets/icons/star.svg" alt="" width="16" height="16"></li>
+          <li><span>Свежий гранат</span><img src="assets/icons/star.svg" alt="" width="16" height="16"></li>
+          <li><span>9 новогодних наборов</span><img src="assets/icons/star.svg" alt="" width="16" height="16"></li>
+          <li><span>От 330 ₽</span><img src="assets/icons/star.svg" alt="" width="16" height="16"></li>
+          <li><span>Ягнёнок — символ года</span><img src="assets/icons/star.svg" alt="" width="16" height="16"></li>
+          <li><span>Сделано с теплом</span><img src="assets/icons/star.svg" alt="" width="16" height="16"></li>
+          <li><span>Новый год 2027</span><img src="assets/icons/star.svg" alt="" width="16" height="16"></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ================= О МАСТЕРСКОЙ ================= -->
+    <section class="section section--cream about" id="about" aria-labelledby="about-title">
+      <div class="container about__grid">
+        <div class="about__visual" data-reveal="left">
+          <div class="about__photo about__photo--main">
+            <picture>
+              <source type="image/webp" srcset="assets/images/prazdnichnyj-set-480.webp 480w, assets/images/prazdnichnyj-set-800.webp 800w, assets/images/prazdnichnyj-set-1280.webp 1280w" sizes="(max-width: 900px) 88vw, 540px">
+              <img src="assets/images/prazdnichnyj-set-800.jpg" srcset="assets/images/prazdnichnyj-set-800.jpg 800w, assets/images/prazdnichnyj-set-1280.jpg 1280w" sizes="(max-width: 900px) 88vw, 540px" alt="Красная коробка с восемью шоколадными шарами и медалью «С Новым годом!» в центре, вокруг еловые ветки и гирлянда" width="800" height="600" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="about__photo about__photo--small">
+            <picture>
+              <source type="image/webp" srcset="assets/images/novogodnyaya-skazka-480.webp 480w, assets/images/novogodnyaya-skazka-800.webp 800w" sizes="(max-width: 900px) 42vw, 250px">
+              <img src="assets/images/novogodnyaya-skazka-800.jpg" srcset="assets/images/novogodnyaya-skazka-800.jpg 800w" sizes="(max-width: 900px) 42vw, 250px" alt="Коробка в красно-зелёную клетку с девятью шоколадными фигурками: снеговики, ёлки, Деды Морозы и медаль «С Новым годом!»" width="800" height="600" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="about__seal" aria-hidden="true">
+            <svg class="about__seal-svg" viewBox="0 0 120 120" role="presentation">
+              <defs>
+                <path id="about-seal-path" d="M 60,60 m -43,0 a 43,43 0 1,1 86,0 a 43,43 0 1,1 -86,0"></path>
+              </defs>
+              <text>
+                <textPath href="#about-seal-path" startOffset="0" textLength="268" lengthAdjust="spacing">РУЧНАЯ РАБОТА • С ЛЮБОВЬЮ • </textPath>
+              </text>
+            </svg>
+            <img src="assets/icons/star.svg" alt="" width="28" height="28">
+          </div>
+        </div>
+
+        <div class="about__content">
+          <p class="kicker" data-reveal><img class="kicker__star" src="assets/icons/star.svg" alt="" width="14" height="14">О мастерской</p>
+          <h2 class="display" id="about-title" data-reveal>Праздник, который мы делаем <em>руками</em></h2>
+          <p class="lead about__lead" data-reveal>
+            Семейная мастерская Росс — небольшая домашняя мастерская. Здесь нет конвейера: каждую фигурку, шар и медаль мы отливаем, декорируем и укладываем в коробку вручную. Поэтому фигурки в наборах всегда немного разные — как и положено ручной работе.
+          </p>
+          <p class="lead about__lead" data-reveal>
+            Мы работаем с бельгийским шоколадом — тёмным, молочным и белым. Среди начинок — грецкий орех, фундук, кешью, миндаль, сублимированная малина и вишня, сушёная клюква и свежий гранат. К Новому году 2027 мы собрали девять наборов — от маленького знака внимания за 330 ₽ до большого семейного сета, в котором есть ягнёнок, символ года.
+          </p>
+
+          <ul class="about__features">
+            <li data-reveal>
+              <span class="about__num">01</span>
+              <div>
+                <h3>Ручная работа</h3>
+                <p>Каждую фигурку, шар и медаль мы делаем и упаковываем вручную. Без конвейера — только внимательная работа с деталями.</p>
+              </div>
+            </li>
+            <li data-reveal>
+              <span class="about__num">02</span>
+              <div>
+                <h3>Бельгийский шоколад</h3>
+                <p>Тёмный, молочный и белый — основа наших наборов. У каждого свой характер: от благородной горчинки до сливочной нежности.</p>
+              </div>
+            </li>
+            <li data-reveal>
+              <span class="about__num">03</span>
+              <div>
+                <h3>Орехи и ягоды</h3>
+                <p>Грецкий орех, фундук, кешью, миндаль, сублимированная малина и вишня, сушёная клюква и свежий гранат. Начинки, ради которых конфету разламывают пополам.</p>
+              </div>
+            </li>
+          </ul>
+
+          <blockquote class="about__quote" data-reveal>
+            <p>Подарок — это внимание, которое можно попробовать на вкус. Мы делаем именно такие.</p>
+            <cite>— Семейная мастерская Росс</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ЦИФРЫ ================= -->
+    <section class="facts" aria-label="Мастерская в цифрах">
+      <div class="container facts__grid">
+        <div class="fact" data-reveal>
+          <strong><span data-count="9">9</span></strong>
+          <span>авторских наборов<br>в новогодней коллекции</span>
+        </div>
+        <div class="fact" data-reveal>
+          <strong><span data-count="8">8</span></strong>
+          <span>начинок: орехи, ягоды<br>и свежий гранат</span>
+        </div>
+        <div class="fact" data-reveal>
+          <strong>от <span data-count="330">330</span> ₽</strong>
+          <span>стартовая цена<br>готового подарка</span>
+        </div>
+        <div class="fact" data-reveal>
+          <strong><span data-count="100">100</span>%</strong>
+          <span>ручная работа:<br>отливка, декор, упаковка</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= КАТАЛОГ ================= -->
+    <section class="section section--cream catalog" id="sets" aria-labelledby="catalog-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__main">
+            <p class="kicker" data-reveal><img class="kicker__star" src="assets/icons/star.svg" alt="" width="14" height="14">Каталог</p>
+            <h2 class="display" id="catalog-title" data-reveal>Найдите свой <em>сладкий подарок</em></h2>
+          </div>
+          <p class="section-head__aside" data-reveal>
+            Девять наборов ручной работы — от мини-подарка за 330 ₽ до большого семейного сета за 1150 ₽. Загляните в карточку «Подробнее», чтобы узнать, что внутри, или сразу пишите в сообщество.
+          </p>
+        </div>
+
+        <div class="catalog__toolbar" data-reveal>
+          <div class="filters" role="group" aria-label="Фильтр наборов по бюджету">
+            <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Все наборы</button>
+            <button class="filter" type="button" data-filter="do-500" aria-pressed="false">До 500 ₽</button>
+            <button class="filter" type="button" data-filter="500-900" aria-pressed="false">500–900 ₽</button>
+            <button class="filter" type="button" data-filter="ot-900" aria-pressed="false">От 900 ₽</button>
+          </div>
+          <p class="catalog__count" id="catalog-count" aria-live="polite">Показано 9 из 9 наборов</p>
+        </div>
+
+        <div class="catalog__grid" id="catalog-grid" data-active-filter="all">
+          <!-- 1. Большой семейный сет -->
+          <article class="set-card set-card--featured" data-set-id="bolshoy-set" data-budget="ot-900" data-price="1150" data-name="Большой семейный сет" data-price-label="1 150 ₽" data-quantity="13 предметов" data-badge="Главный подарок" data-tagline="Тринадцать поводов собраться за одним столом" data-description="Тринадцать шоколадных фигур в большой красной коробке: двенадцать шаров из тёмного и белого шоколада и белый ягнёнок в венке в самом центре. Самый большой набор мастерской — для семьи, когда за столом собираются все, и для тех, кому нужен подарок с размахом." data-details="12 шаров и шоколадный ягнёнок в венке в центре|Тёмный и белый шоколад|Большая красная коробка с белыми снежинками|13 отдельных секций с бумажными розетками" data-reveal>
+            <div class="set-card__media">
+              <picture>
+                <source type="image/webp" srcset="assets/images/bolshoy-set-480.webp 480w, assets/images/bolshoy-set-800.webp 800w, assets/images/bolshoy-set-1280.webp 1280w" sizes="(max-width: 820px) 92vw, (max-width: 1100px) 60vw, 740px">
+                <img src="assets/images/bolshoy-set-800.jpg" srcset="assets/images/bolshoy-set-800.jpg 800w, assets/images/bolshoy-set-1280.jpg 1280w" sizes="(max-width: 820px) 92vw, (max-width: 1100px) 60vw, 740px" alt="Большая красная коробка с белыми снежинками, в которой тринадцать шоколадных фигур: двенадцать шаров из тёмного и белого шоколада по краям и белый шоколадный ягнёнок в венке с бантом в центре. Коробка стоит на деревянном столе среди еловых веток, гирлянды, шишек, деревянных снежинок и красных ёлочных шаров." width="800" height="600" loading="lazy" decoding="async">
+              </picture>
+              <span class="set-card__badge">Главный подарок</span>
+              <span class="set-card__qty">13 предметов</span>
+            </div>
+            <div class="set-card__body">
+              <div class="set-card__top">
+                <h3 class="set-card__title display">Большой семейный сет</h3>
+                <p class="set-card__price">1 150 ₽</p>
+              </div>
+              <p class="set-card__tagline">Тринадцать поводов собраться за одним столом</p>
+              <p class="set-card__desc">Тринадцать шоколадных фигур в большой красной коробке: двенадцать шаров из тёмного и белого шоколада и белый ягнёнок в венке в самом центре. Самый большой набор мастерской — для семьи, когда за столом собираются все.</p>
+              <div class="set-card__footer">
+                <button class="set-card__more" type="button" data-open-set aria-label="Подробнее о наборе «Большой семейный сет»">
+                  <span>Подробнее</span>
+                  <img src="assets/icons/arrow-up-right.svg" alt="" width="16" height="16">
+                </button>
+                <a class="btn btn--sm btn--berry set-card__order" href="https://vk.ru/club243371037" target="_blank" rel="noopener" aria-label="Заказать набор «Большой семейный сет» во ВКонтакте">
+                  <span>Заказать в VK</span>
+                  <img src="assets/icons/vk.svg" alt="" width="16" height="16">
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Новогодняя сказка -->
+          <article class="set-card" data-set-id="novogodnyaya-skazka" data-budget="500-900" data-price="670" data-name="Новогодняя сказка" data-price-label="670 ₽" data-quantity="9 фигурок" data-badge="Хит" data-tagline="Целая сказка в коробке — фигурка за фигуркой" data-description="Девять шоколадных фигурок в коробке в красно-зелёную клетку: снеговики, ёлки, Деды Морозы, квадраты с бантиками и медаль «С Новым годом!». Набор, в котором есть всё, что мы любим с детства, — от Деда Мороза до ёлки. Приятный подарок для семьи с детьми и для взрослых, которые всё ещё верят в чудеса." data-details="2 снеговика, 2 ёлки, 2 Деда Мороза, 2 квадрата с бантиками и медаль «С Новым годом!»|Тёмный, молочный и белый шоколад|Коробка в красно-зелёную клетку с бумажными розетками" data-reveal style="--reveal-delay: 80ms">
+            <div class="set-card__media">
+              <picture>
+                <source type="image/webp" srcset="assets/images/novogodnyaya-skazka-480.webp 480w, assets/images/novogodnyaya-skazka-800.webp 800w, assets/images/novogodnyaya-skazka-1280.webp 1280w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 400px">
+                <img src="assets/images/novogodnyaya-skazka-800.jpg" srcset="assets/images/novogodnyaya-skazka-800.jpg 800w, assets/images/novogodnyaya-skazka-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 400px" alt="Коробка в красно-зелёную клетку с девятью шоколадными фигурками в бумажных розетках: два снеговика, два Деда Мороза, две ёлки, два белых квадрата с бантиками и тёмная медаль «С Новым годом!» в центре." width="800" height="600" loading="lazy" decoding="async">
+              </picture>
+              <span class="set-card__badge">Хит</span>
+              <span class="set-card__qty">9 фигурок</span>
+            </div>
+            <div class="set-card__body">
+              <div class="set-card__top">
+                <h3 class="set-card__title display">Новогодняя сказка</h3>
+                <p class="set-card__price">670 ₽</p>
+              </div>
+              <p class="set-card__tagline">Целая сказка в коробке — фигурка за фигуркой</p>
+              <p class="set-card__desc">Девять шоколадных фигурок в коробке в красно-зелёную клетку: снеговики, ёлки, Деды Морозы, квадраты с бантиками и медаль «С Новым годом!».</p>
+              <div class="set-card__footer">
+                <button class="set-card__more" type="button" data-open-set aria-label="Подробнее о наборе «Новогодняя сказка»">
+                  <span>Подробнее</span>
+                  <img src="assets/icons/arrow-up-right.svg" alt="" width="16" height="16">
+                </button>
+                <a class="btn btn--sm btn--berry set-card__order" href="https://vk.ru/club243371037" target="_blank" rel="noopener" aria-label="Заказать набор «Новогодняя сказка» во ВКонтакте">
+                  <span>Заказать в VK</span>
+                  <img src="assets/icons/vk.svg" alt="" width="16" height="16">
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Праздничный сет -->
+          <article class="set-card" data-set-id="prazdnichnyj-set" data-budget="ot-900" data-price="910" data-name="Праздничный сет" data-price-label="910 ₽" data-quantity="9 предметов" data-badge="Для семьи и друзей" data-tagline="Восемь шаров и медаль — хватит на всю компанию" data-description="Девять предметов в красной коробке: восемь шаров из тёмного и белого шоколада и медаль «С Новым годом!» в центре. Набор, которого хватит на большую компанию: его удобно поставить на праздничный стол или разделить на несколько небольших подарков." data-details="8 шаров и медаль «С Новым годом!» в центре|Тёмный и белый шоколад, ягодные вкрапления|Красная коробка с белыми снежинками и бумажными розетками" data-reveal>
+            <div class="set-card__media">
+              <picture>
+                <source type="image/webp" srcset="assets/images/prazdnichnyj-set-480.webp 480w, assets/images/prazdnichnyj-set-800.webp 800w, assets/images/prazdnichnyj-set-1280.webp 1280w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 400px">
+                <img src="assets/images/prazdnichnyj-set-800.jpg" srcset="assets/images/prazdnichnyj-set-800.jpg 800w, assets/images/prazdnichnyj-set-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 400px" alt="Красная коробка с белыми снежинками, в которой девять шоколадных предметов: восемь шаров из тёмного и белого шоколада с ягодными вкраплениями и тёмная медаль «С Новым годом!» в центре." width="800" height="600" loading="lazy" decoding="async">
+              </picture>
+              <span class="set-card__badge">Для семьи и друзей</span>
+              <span class="set-card__qty">9 предметов</span>
+            </div>
+            <div class="set-card__body">
+              <div class="set-card__top">
+                <h3 class="set-card__title display">Праздничный сет</h3>
+                <p class="set-card__price">910 ₽</p>
+              </div>
+              <p class="set-card__tagline">Восемь шаров и медаль — хватит на всю компанию</p>
+              <p class="set-card__desc">Девять предметов в красной коробке: восемь шаров из тёмного и белого шоколада и медаль «С Новым годом!» в центре. Удобно поставить на праздничный стол или разделить на несколько подарков.</p>
+              <div class="set-card__footer">
+                <button class="set-card__more" type="button" data-open-set aria-label="Подробнее о наборе «Праздничный сет»">
+                  <span>Подробнее</span>
+                  <img src="assets/icons/arrow-up-right.svg" alt="" width="16" height="16">
+                </button>
+                <a class="btn btn--sm btn--berry set-card__order" href="https://vk.ru/club243371037" target="_blank" rel="noopener" aria-label="Заказать набор «Праздничный сет» во ВКонтакте">
+                  <span>Заказать в VK</span>
+                  <img src="assets/icons/vk.svg" alt="" width="16" height="16">
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Гранатовое сердце -->
+          <article class="set-card" data-set-id="granatovoe-serdce" data-budget="500-900" data-price="810" data-name="Гранатовое сердце" data-price-label="810 ₽" data-quantity="12 конфет" data-badge="Со свежим гранатом" data-tagline="Бублики и сердечки с сочными зёрнами граната" data-description="Двенадцать конфет в розовой коробке: шесть бубликов и шесть сердечек, и в каждой — свежий гранат. Сочные зёрна дают лёгкую кислинку, которая красиво оттеняет шоколад. Набор для тех, кто любит яркие сочетания и не боится попробовать что-то новое." data-details="6 конфет-бубликов и 6 сердечек|Свежий гранат в составе|Розовая коробка с бумажными розетками и розовой бумагой" data-reveal style="--reveal-delay: 80ms">
+            <div class="set-card__media">
+              <picture>
+                <source type="image/webp" srcset="assets/images/granatovoe-serdce-480.webp 480w, assets/images/granatovoe-serdce-800.webp 800w, assets/images/granatovoe-serdce-1280.webp 1280w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 400px">
+                <img src="assets/images/granatovoe-serdce-800.jpg" srcset="assets/images/granatovoe-serdce-800.jpg 800w, assets/images/granatovoe-serdce-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 400px" alt="Розовая коробка с двенадцатью шоколадными конфетами в бумажных розетках: шесть бубликов и шесть сердечек, на некоторых видны зёрна граната." width="800" height="600" loading="lazy" decoding="async">
+              </picture>
+              <span class="set-card__badge">Со свежим гранатом</span>
+              <span class="set-card__qty">12 конфет</span>
+            </div>
+            <div class="set-card__body">
+              <div class="set-card__top">
+                <h3 class="set-card__title display">Гранатовое сердце</h3>
+                <p class="set-card__price">810 ₽</p>
+              </div>
+              <p class="set-card__tagline">Бублики и сердечки с сочными зёрнами граната</p>
+              <p class="set-card__desc">Двенадцать конфет в розовой коробке: шесть бубликов и шесть сердечек, и в каждой — свежий гранат. Сочные зёрна дают лёгкую кислинку, которая красиво оттеняет шоколад.</p>
+              <div class="set-card__footer">
+                <button class="set-card__more" type="button" data-open-set aria-label="Подробнее о наборе «Гранатовое сердце»">
+                  <span>Подробнее</span>
+                  <img src="assets/icons/arrow-up-right.svg" alt="" width="16" height="16">
+                </button>
+                <a class="btn btn--sm btn--berry set-card__order" href="https://vk.ru/club243371037" target="_blank" rel="noopener" aria-label="Заказать набор «Гранатовое сердце» во ВКонтакте">
+                  <span>Заказать в VK</span>
+                  <img src="assets/icons/vk.svg" alt="" width="16" height="16">
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Новогодние шары -->
+          <article class="set-card" data-set-id="shary-5" data-budget="do-500" data-price="430" data-name="Новогодние шары" data-price-label="430 ₽" data-quantity="5 конфет" data-badge="Мини-подарок" data-tagline="Маленький праздник в красной коробке" data-description="Пять шоколадных конфет в красной коробке: четыре шара и медаль «С Новым годом!» в центре. Молочный и белый шоколад, тёмная медаль с пожеланием и ягодные вкрапления. Небольшой подарок для коллеги, друга или того, кому хочется просто сделать приятно." data-details="4 шоколадных шара и медаль «С Новым годом!» в центре|Тёмный, молочный и белый шоколад|Красная коробка с зимним принтом и бумажными розетками" data-reveal style="--reveal-delay: 160ms">
+            <div class="set-card__media">
+              <picture>
+                <source type="image/webp" srcset="assets/images/shary-5-480.webp 480w, assets/images/shary-5-800.webp 800w, assets/images/shary-5-1280.webp 1280w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 400px">
+                <img src="assets/images/shary-5-800.jpg" srcset="assets/images/shary-5-800.jpg 800w, assets/images/shary-5-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 400px" alt="Красная коробка с пятью шоколадными конфетами в бумажных розетках: два шара из молочного шоколада с золотистым отливом, два белых шара с ягодными вкраплениями и тёмная медаль «С Новым годом!» в центре." width="800" height="450" loading="lazy" decoding="async">
+              </picture>
+              <span class="set-card__badge">Мини-подарок</span>
+              <span class="set-card__qty">5 конфет</span>
+            </div>
+            <div class="set-card__body">
+              <div class="set-card__top">
+                <h3 class="set-card__title display">Новогодние шары</h3>
+                <p class="set-card__price">430 ₽</p>
+              </div>
+              <p class="set-card__tagline">Маленький праздник в красной коробке</p>
+              <p class="set-card__desc">Пять шоколадных конфет в красной коробке: четыре шара и медаль «С Новым годом!» в центре. Молочный и белый шоколад, тёмная медаль с пожеланием и ягодные вкрапления.</p>
+              <div class="set-card__footer">
+                <button class="set-card__more" type="button" data-open-set aria-label="Подробнее о наборе «Новогодние шары»">
+                  <span>Подробнее</span>
+                  <img src="assets/icons/arrow-up-right.svg" alt="" width="16" height="16">
+                </button>
+                <a class="btn btn--sm btn--berry set-card__order" href="https://vk.ru/club243371037" target="_blank" rel="noopener" aria-label="Заказать набор «Новогодние шары» во ВКонтакте">
+                  <span>Заказать в VK</span>
+                  <img src="assets/icons/vk.svg" alt="" width="16" height="16">
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Сладкое признание -->
+          <article class="set-card" data-set-id="sladkoe-priznanie" data-budget="do-500" data-price="490" data-name="Сладкое признание" data-price-label="490 ₽" data-quantity="6 сердечек" data-badge="Сердечный подарок" data-tagline="Шесть сердец, чтобы сказать главное без слов" data-description="Шесть шоколадных сердечек в вытянутой коробке с хвойным принтом — и у каждого свой узор: полоски, грани, сердечко в сердечке. Такой набор говорит за вас: его приятно подарить любимому человеку, маме или близкой подруге." data-details="6 шоколадных сердечек, каждое со своим узором|Вытянутая коробка с хвойным принтом|Бумажные розетки для каждого сердечка" data-reveal>
+            <div class="set-card__media">
+              <picture>
+                <source type="image/webp" srcset="assets/images/sladkoe-priznanie-480.webp 480w, assets/images/sladkoe-priznanie-800.webp 800w, assets/images/sladkoe-priznanie-1280.webp 1280w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 400px">
+                <img src="assets/images/sladkoe-priznanie-800.jpg" srcset="assets/images/sladkoe-priznanie-800.jpg 800w, assets/images/sladkoe-priznanie-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 400px" alt="Вытянутая коробка с хвойным принтом, в которой в ряд лежат шесть шоколадных сердечек с разными узорами: гладкое, с полосками, с гранями, сердечко в сердечке, с выпуклой серединкой и с завитком." width="800" height="450" loading="lazy" decoding="async">
+              </picture>
+              <span class="set-card__badge">Сердечный подарок</span>
+              <span class="set-card__qty">6 сердечек</span>
+            </div>
+            <div class="set-card__body">
+              <div class="set-card__top">
+                <h3 class="set-card__title display">Сладкое признание</h3>
+                <p class="set-card__price">490 ₽</p>
+              </div>
+              <p class="set-card__tagline">Шесть сердец, чтобы сказать главное без слов</p>
+              <p class="set-card__desc">Шесть шоколадных сердечек в вытянутой коробке с хвойным принтом — и у каждого свой узор: полоски, грани, сердечко в сердечке. Такой набор говорит за вас.</p>
+              <div class="set-card__footer">
+                <button class="set-card__more" type="button" data-open-set aria-label="Подробнее о наборе «Сладкое признание»">
+                  <span>Подробнее</span>
+                  <img src="assets/icons/arrow-up-right.svg" alt="" width="16" height="16">
+                </button>
+                <a class="btn btn--sm btn--berry set-card__order" href="https://vk.ru/club243371037" target="_blank" rel="noopener" aria-label="Заказать набор «Сладкое признание» во ВКонтакте">
+                  <span>Заказать в VK</span>
+                  <img src="assets/icons/vk.svg" alt="" width="16" height="16">
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Тёплый вечер вдвоём -->
+          <article class="set-card" data-set-id="teplyj-vecher" data-budget="do-500" data-price="470" data-name="Тёплый вечер вдвоём" data-price-label="470 ₽" data-quantity="6 фигурок" data-badge="Для двоих" data-tagline="Шесть фигурок для неспешного чая вдвоём" data-description="Шесть фигурок в белой коробке с прозрачным окном: две ёлочки, два ягнёнка, снеговик и медаль «С Новым годом!». Набор для неспешного вечера вдвоём под гирляндами — с чаем, разговорами и последней конфетой, которую хочется разделить пополам." data-details="2 ёлочки, 2 ягнёнка, снеговик и медаль «С Новым годом!»|Тёмный, молочный и белый шоколад|Белая коробка с прозрачным окном в крышке" data-reveal style="--reveal-delay: 80ms">
+            <div class="set-card__media">
+              <picture>
+                <source type="image/webp" srcset="assets/images/teplyj-vecher-480.webp 480w, assets/images/teplyj-vecher-800.webp 800w, assets/images/teplyj-vecher-1280.webp 1280w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 400px">
+                <img src="assets/images/teplyj-vecher-800.jpg" srcset="assets/images/teplyj-vecher-800.jpg 800w, assets/images/teplyj-vecher-1280.jpg 1280w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 400px" alt="Белая коробка с прозрачным окном в крышке и шестью шоколадными фигурками в бумажных розетках: две белые ёлочки, два молочных ягнёнка с закрученными рожками, белый снеговик и тёмная медаль «С Новым годом!»." width="800" height="600" loading="lazy" decoding="async">
+              </picture>
+              <span class="set-card__badge">Для двоих</span>
+              <span class="set-card__qty">6 фигурок</span>
+            </div>
+            <div class="set-card__body">
+              <div class="set-card__top">
+                <h3 class="set-card__title display">Тёплый вечер вдвоём</h3>
+                <p class="set-card__price">470 ₽</p>
+              </div>
+              <p class="set-card__tagline">Шесть фигурок для неспешного чая вдвоём</p>
+              <p class="set-card__desc">Шесть фигурок в белой коробке с прозрачным окном: две ёлочки, два ягнёнка, снеговик и медаль «С Новым годом!». Набор для неспешного вечера вдвоём под гирляндами.</p>
+              <div class="set-card__footer">
+                <button class="set-card__more" type="button" data-open-set aria-label="Подробнее о наборе «Тёплый вечер вдвоём»">
+                  <span>Подробнее</span>
+                  <img src="assets/icons/arrow-up-right.svg" alt="" width="16" height="16">
+                </button>
+                <a class="btn btn--sm btn--berry set-card__order" href="https://vk.ru/club243371037" target="_blank" rel="noopener" aria-label="Заказать набор «Тёплый вечер вдвоём» во ВКонтакте">
+                  <span>Заказать в VK</span>
+                  <img src="assets/icons/vk.svg" alt="" width="16" height="16">
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. Сладкий сюрприз -->
+          <article class="set-card set-card--portrait" data-set-id="sladkij-syurpriz" data-budget="do-500" data-price="360" data-name="Сладкий сюрприз" data-price-label="360 ₽" data-quantity="4 фигурки" data-badge="С окошком и бантом" data-tagline="Коробка с окошком, в которой спрятан праздник" data-description="Четыре шоколадные фигурки в подарочной коробке с прозрачным окном и бантом: белый ягнёнок, молочный квадрат с бантиком, белая буква «С» и Дед Мороз. Маленький сюрприз, который приятно вручить просто так — коллеге, другу или ребёнку. А буква «С» — начало поздравления «С Новым годом!»." data-details="Ягнёнок, квадрат с бантиком, буква «С» и Дед Мороз|Молочный и белый шоколад|Подарочная коробка с прозрачным окном, бантом и хвойной веточкой" data-reveal style="--reveal-delay: 160ms">
+            <div class="set-card__media">
+              <picture>
+                <source type="image/webp" srcset="assets/images/sladkij-syurpriz-480.webp 480w, assets/images/sladkij-syurpriz-800.webp 800w, assets/images/sladkij-syurpriz-1169.webp 1169w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 400px">
+                <img src="assets/images/sladkij-syurpriz-800.jpg" srcset="assets/images/sladkij-syurpriz-800.jpg 800w, assets/images/sladkij-syurpriz-1169.jpg 1169w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 400px" alt="Коллаж из трёх кадров: красная коробка с четырьмя шоколадными фигурками — молочный квадрат с бантиком и звёздочкой, белый ягнёнок, белая буква «С» и молочный Дед Мороз; и белая подарочная коробка с прозрачным окном, красной лентой и бантом." width="800" height="876" loading="lazy" decoding="async">
+              </picture>
+              <span class="set-card__badge">С окошком и бантом</span>
+              <span class="set-card__qty">4 фигурки</span>
+            </div>
+            <div class="set-card__body">
+              <div class="set-card__top">
+                <h3 class="set-card__title display">Сладкий сюрприз</h3>
+                <p class="set-card__price">360 ₽</p>
+              </div>
+              <p class="set-card__tagline">Коробка с окошком, в которой спрятан праздник</p>
+              <p class="set-card__desc">Четыре шоколадные фигурки в подарочной коробке с прозрачным окном и бантом: белый ягнёнок, молочный квадрат с бантиком, белая буква «С» и Дед Мороз.</p>
+              <div class="set-card__footer">
+                <button class="set-card__more" type="button" data-open-set aria-label="Подробнее о наборе «Сладкий сюрприз»">
+                  <span>Подробнее</span>
+                  <img src="assets/icons/arrow-up-right.svg" alt="" width="16" height="16">
+                </button>
+                <a class="btn btn--sm btn--berry set-card__order" href="https://vk.ru/club243371037" target="_blank" rel="noopener" aria-label="Заказать набор «Сладкий сюрприз» во ВКонтакте">
+                  <span>Заказать в VK</span>
+                  <img src="assets/icons/vk.svg" alt="" width="16" height="16">
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 9. Счастья в Новом году (широкая карточка) -->
+          <article class="set-card set-card--wide" data-set-id="schastya-v-novom" data-budget="do-500" data-price="330" data-name="Счастья в Новом году" data-price-label="330 ₽" data-quantity="3 предмета" data-badge="Самый доступный" data-tagline="Два ягнёнка и медаль с самым тёплым пожеланием" data-description="Три шоколадных предмета в красной коробке: два белых ягнёнка с бантиками и тёмная медаль «Счастья в Новом году!» в центре. Самый доступный набор мастерской — тёплый знак внимания, в котором пожелание уже написано на шоколаде." data-details="Два белых шоколадных ягнёнка с бантиками|Медаль «Счастья в Новом году!»|Подарочная коробка с прозрачным окном и зимним принтом" data-reveal>
+            <div class="set-card__media">
+              <picture>
+                <source type="image/webp" srcset="assets/images/schastya-v-novom-480.webp 480w, assets/images/schastya-v-novom-800.webp 800w, assets/images/schastya-v-novom-1280.webp 1280w" sizes="(max-width: 820px) 92vw, 440px">
+                <img src="assets/images/schastya-v-novom-800.jpg" srcset="assets/images/schastya-v-novom-800.jpg 800w, assets/images/schastya-v-novom-1280.jpg 1280w" sizes="(max-width: 820px) 92vw, 440px" alt="Коллаж из четырёх кадров: красная коробка с двумя белыми шоколадными ягнёнками с бантиками и тёмной медалью «Счастья в Новом году!» в центре, а также белая подарочная коробка с прозрачным окном и зимним принтом." width="800" height="450" loading="lazy" decoding="async">
+              </picture>
+              <span class="set-card__badge">Самый доступный</span>
+              <span class="set-card__qty">3 предмета</span>
+            </div>
+            <div class="set-card__body">
+              <div class="set-card__top">
+                <h3 class="set-card__title display">Счастья в Новом году</h3>
+                <p class="set-card__price">330 ₽</p>
+              </div>
+              <p class="set-card__tagline">Два ягнёнка и медаль с самым тёплым пожеланием</p>
+              <p class="set-card__desc">Три шоколадных предмета в красной коробке: два белых ягнёнка с бантиками и тёмная медаль «Счастья в Новом году!» в центре. Самый доступный набор мастерской — тёплый знак внимания, в котором пожелание уже написано на шоколаде.</p>
+              <div class="set-card__footer">
+                <button class="set-card__more" type="button" data-open-set aria-label="Подробнее о наборе «Счастья в Новом году»">
+                  <span>Подробнее</span>
+                  <img src="assets/icons/arrow-up-right.svg" alt="" width="16" height="16">
+                </button>
+                <a class="btn btn--sm btn--berry set-card__order" href="https://vk.ru/club243371037" target="_blank" rel="noopener" aria-label="Заказать набор «Счастья в Новом году» во ВКонтакте">
+                  <span>Заказать в VK</span>
+                  <img src="assets/icons/vk.svg" alt="" width="16" height="16">
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CTA-плитка в сетке -->
+          <aside class="catalog__cta-tile" data-reveal aria-label="Помощь с выбором набора">
+            <img class="catalog__cta-star" src="assets/icons/sparkles.svg" alt="" width="42" height="42">
+            <p class="catalog__cta-kicker">Не знаете, что выбрать?</p>
+            <h3 class="display">Подскажем, какой набор подойдёт вашему поводу</h3>
+            <a class="btn btn--gold btn--sm" href="https://vk.ru/club243371037" target="_blank" rel="noopener">
+              <span>Спросить в VK</span>
+              <img class="btn__arrow" src="assets/icons/arrow-up-right.svg" alt="" width="16" height="16">
+            </a>
+          </aside>
+        </div>
+
+        <p class="catalog__note" data-reveal>
+          Цены указаны за набор. Точный состав и начинки конкретного набора уточняйте при заказе в сообществе. В составе наборов могут быть орехи — если есть аллергия, обязательно скажите нам при заказе.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= НАЧИНКИ ================= -->
+    <section class="section section--dark ingredients" id="ingredients" aria-labelledby="ingredients-title">
+      <div class="ingredients__glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__main">
+            <p class="kicker" data-reveal><img class="kicker__star" src="assets/icons/star.svg" alt="" width="14" height="14">Начинки</p>
+            <h2 class="display" id="ingredients-title" data-reveal>Что скрывается <em>под шоколадом</em></h2>
+          </div>
+          <p class="section-head__aside" data-reveal>
+            Под гладкой шоколадной оболочкой — характер. Орехи добавляют хруст, сублимированные ягоды — яркую кислинку, а свежий гранат — сочность. Сочетания в наборах могут отличаться, поэтому точный состав лучше уточнить при заказе — расскажем, что внутри.
+          </p>
+        </div>
+
+        <div class="ingredients__types" data-reveal>
+          <span class="ingredients__types-label">Бельгийский шоколад</span>
+          <ul>
+            <li><span class="choco-dot choco-dot--dark" aria-hidden="true"></span>Тёмный</li>
+            <li><span class="choco-dot choco-dot--milk" aria-hidden="true"></span>Молочный</li>
+            <li><span class="choco-dot choco-dot--white" aria-hidden="true"></span>Белый</li>
+          </ul>
+        </div>
+
+        <ul class="ingredients__grid">
+          <li class="ingredient" data-reveal>
+            <span class="ingredient__icon"><img src="assets/icons/walnut.svg" alt="" width="58" height="58" loading="lazy"></span>
+            <h3>Грецкий орех</h3>
+            <p>Хрустящая мякоть с лёгкой горчинкой — классика, которая делает шоколад глубже.</p>
+          </li>
+          <li class="ingredient" data-reveal style="--reveal-delay: 60ms">
+            <span class="ingredient__icon"><img src="assets/icons/hazelnut.svg" alt="" width="58" height="58" loading="lazy"></span>
+            <h3>Фундук</h3>
+            <p>Сладковатый, округлый вкус и хрустящая серединка — беспроигрышное сочетание с шоколадом.</p>
+          </li>
+          <li class="ingredient" data-reveal style="--reveal-delay: 120ms">
+            <span class="ingredient__icon"><img src="assets/icons/cashew.svg" alt="" width="58" height="58" loading="lazy"></span>
+            <h3>Кешью</h3>
+            <p>Сливочный, нежный, чуть сладкий — смягчает вкус и добавляет бархатистости.</p>
+          </li>
+          <li class="ingredient" data-reveal style="--reveal-delay: 180ms">
+            <span class="ingredient__icon"><img src="assets/icons/almond.svg" alt="" width="58" height="58" loading="lazy"></span>
+            <h3>Миндаль</h3>
+            <p>Тонкий аромат и благородный хруст — штрих, который делает вкус собранным.</p>
+          </li>
+          <li class="ingredient" data-reveal>
+            <span class="ingredient__icon"><img src="assets/icons/raspberry.svg" alt="" width="58" height="58" loading="lazy"></span>
+            <h3>Сублимированная малина</h3>
+            <p>Яркая ягодная кислинка и лёгкий хруст — как кусочек лета в зимней коробке.</p>
+          </li>
+          <li class="ingredient" data-reveal style="--reveal-delay: 60ms">
+            <span class="ingredient__icon"><img src="assets/icons/cherry.svg" alt="" width="58" height="58" loading="lazy"></span>
+            <h3>Сублимированная вишня</h3>
+            <p>Насыщенная, чуть терпкая — вкус, который узнаёшь с первого кусочка.</p>
+          </li>
+          <li class="ingredient" data-reveal style="--reveal-delay: 120ms">
+            <span class="ingredient__icon"><img src="assets/icons/cranberry.svg" alt="" width="58" height="58" loading="lazy"></span>
+            <h3>Сушёная клюква</h3>
+            <p>Сладко-кислая, без горечи — та самая ягодная свежесть, которая освежает вкус.</p>
+          </li>
+          <li class="ingredient" data-reveal style="--reveal-delay: 180ms">
+            <span class="ingredient__icon"><img src="assets/icons/pomegranate.svg" alt="" width="58" height="58" loading="lazy"></span>
+            <h3>Свежий гранат</h3>
+            <p>Сочные зёрна с приятной кислинкой — ими мы наполняем конфеты-бублики.</p>
+          </li>
+        </ul>
+
+        <div class="ingredients__note" data-reveal>
+          <img src="assets/icons/heart.svg" alt="" width="22" height="22">
+          <p><strong>Важно:</strong> в составе наборов есть орехи. Если у вас или у получателя подарка аллергия, напишите нам перед заказом — уточним состав конкретного набора и подскажем, что выбрать.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= КАК ЗАКАЗАТЬ ================= -->
+    <section class="section section--cream how" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__main">
+            <p class="kicker" data-reveal><img class="kicker__star" src="assets/icons/star.svg" alt="" width="14" height="14">Как заказать</p>
+            <h2 class="display" id="how-title" data-reveal>Четыре шага до <em>сладкого подарка</em></h2>
+          </div>
+          <p class="section-head__aside" data-reveal>
+            Корзины на сайте нет: заказ оформляется в переписке, чтобы мы могли ответить на вопросы и обсудить детали. Вот как всё устроено.
+          </p>
+        </div>
+
+        <div class="journey" id="journey">
+          <div class="journey__visual">
+            <div class="journey__scene" id="journey-scene">
+              <div class="journey__scene-head">
+                <span class="journey__step-label" id="journey-step-label">Шаг 01 из 04</span>
+                <span class="journey__brand">Семейная мастерская Росс</span>
+              </div>
+
+              <svg class="journey__path" id="journey-path-svg" viewBox="0 0 400 560" preserveAspectRatio="none" aria-hidden="true">
+                <path class="journey__path-base" id="journey-path-base" d="M120 470 C 185 462 250 430 285 380 C 320 330 180 300 120 260 C 80 232 210 200 270 150" vector-effect="non-scaling-stroke"></path>
+                <path class="journey__path-progress" id="journey-path-progress" d="M120 470 C 185 462 250 430 285 380 C 320 330 180 300 120 260 C 80 232 210 200 270 150" vector-effect="non-scaling-stroke"></path>
+              </svg>
+
+              <span class="journey__milestone" data-milestone="0" style="--mx: 30%; --my: 84%;" aria-hidden="true">1</span>
+              <span class="journey__milestone" data-milestone="1" style="--mx: 71.25%; --my: 67.86%;" aria-hidden="true">2</span>
+              <span class="journey__milestone" data-milestone="2" style="--mx: 30%; --my: 46.43%;" aria-hidden="true">3</span>
+              <span class="journey__milestone" data-milestone="3" style="--mx: 67.5%; --my: 26.79%;" aria-hidden="true">4</span>
+
+              <div class="journey__mascot" id="journey-mascot">
+                <img src="assets/mascot.svg" alt="Шоколадный человечек — маскот мастерской" width="132" height="158">
+              </div>
+
+              <div class="journey__bubble" id="journey-bubble">
+                <span class="journey__bubble-quote" aria-hidden="true">“</span>
+                <span id="journey-bubble-text">Этот я бы выбрал сам!</span>
+              </div>
+
+              <img class="journey__flake journey__flake--one" src="assets/icons/snowflake.svg" alt="" width="28" height="28">
+              <img class="journey__flake journey__flake--two" src="assets/icons/star.svg" alt="" width="20" height="20">
+            </div>
+          </div>
+
+          <ol class="journey__steps" id="journey-steps">
+            <li class="step" data-step="0">
+              <div class="step__card">
+                <span class="step__num">01</span>
+                <h3 class="display">Выбираете набор</h3>
+                <p>Загляните в каталог и выберите набор, который подходит по поводу и бюджету. Если колеблетесь между двумя — напишите нам, поможем определиться.</p>
+              </div>
+            </li>
+            <li class="step" data-step="1">
+              <div class="step__card">
+                <span class="step__num">02</span>
+                <h3 class="display">Пишете в сообщество ВК</h3>
+                <p>Напишите нам в сообщество ВКонтакте: подскажем, что внутри, и ответим на вопросы. Там же договоримся о деталях заказа.</p>
+              </div>
+            </li>
+            <li class="step" data-step="2">
+              <div class="step__card">
+                <span class="step__num">03</span>
+                <h3 class="display">Мастерская вручную готовит и упаковывает</h3>
+                <p>Мастерская вручную отливает фигурки, добавляет начинки и упаковывает набор в праздничную коробку. Каждый набор собирается с вниманием к деталям.</p>
+              </div>
+            </li>
+            <li class="step" data-step="3">
+              <div class="step__card">
+                <span class="step__num">04</span>
+                <h3 class="display">Дарите или получаете праздник</h3>
+                <p>Остаётся вручить набор — или открыть коробку самому, если очень хочется. Праздник начинается с первой конфеты.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <p class="how__note" data-reveal>
+          <img src="assets/icons/gift.svg" alt="" width="22" height="22">
+          <span>Способ получения и другие детали обсуждаем в сообществе — расскажем всё честно и без сюрпризов.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section section--cream faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq__grid">
+        <div class="faq__intro">
+          <p class="kicker" data-reveal><img class="kicker__star" src="assets/icons/star.svg" alt="" width="14" height="14">Вопросы</p>
+          <h2 class="display" id="faq-title" data-reveal>О чём нас <em>спрашивают</em></h2>
+          <p class="lead faq__lead" data-reveal>Собрали ответы на самые частые вопросы. Если не нашли свой — напишите в сообщество, мы рядом.</p>
+
+          <div class="faq__help" data-reveal>
+            <img class="faq__mascot" src="assets/mascot.svg" alt="" width="112" height="134" loading="lazy">
+            <div>
+              <strong>Не нашли ответ?</strong>
+              <p>Подскажем по набору, составу и получению — просто напишите нам.</p>
+              <a class="link-arrow link-arrow--dark" href="https://vk.ru/club243371037" target="_blank" rel="noopener">
+                <span>Задать вопрос</span>
+                <img src="assets/icons/arrow-up-right.svg" alt="" width="15" height="15">
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq__list" data-reveal>
+          <details class="faq-item" name="faq" open>
+            <summary>
+              <span>Как заказать набор?</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__answer">
+              <p>Выберите набор в каталоге и напишите нам в сообщество ВКонтакте. Мы уточним состав, ответим на вопросы и обсудим детали заказа в переписке.</p>
+            </div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary>
+              <span>Можно ли выбрать или уточнить начинку?</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__answer">
+              <p>Начинки в наборах различаются. Напишите, какие вы любите, а какие не едите, — подскажем, что есть в наборах, и обсудим детали.</p>
+            </div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary>
+              <span>Есть ли доставка и самовывоз?</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__answer">
+              <p>Способ получения обсуждаем в сообществе ВКонтакте: напишите нам, и мы расскажем, какие варианты возможны в вашем случае.</p>
+            </div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary>
+              <span>Сколько хранится шоколад?</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__answer">
+              <p>Всё зависит от начинки: орехи, сублимированные ягоды и свежий гранат ведут себя по-разному. Точные сроки для вашего набора уточняйте при заказе — подскажем, как его лучше хранить.</p>
+            </div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary>
+              <span>Подойдёт ли набор как подарок? Есть ли упаковка?</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__answer">
+              <p>Да, каждый набор — готовый подарок в праздничной коробке. У некоторых наборов коробка с прозрачным окном и бантом: её приятно вручать без дополнительной упаковки.</p>
+            </div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary>
+              <span>Почему наборы могут немного отличаться от фото?</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__answer">
+              <p>Наборы делаются и собираются вручную, поэтому фигурки, узоры и оттенки шоколада могут немного отличаться от фотографий. Это не недостаток, а почерк ручной работы.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ФИНАЛЬНЫЙ CTA ================= -->
+    <section class="cta" id="contact" aria-labelledby="cta-title">
+      <canvas id="snow-canvas-cta" class="cta__snow" aria-hidden="true"></canvas>
+      <div class="cta__bg" aria-hidden="true">
+        <span class="cta__ring cta__ring--one"></span>
+        <span class="cta__ring cta__ring--two"></span>
+      </div>
+      <div class="container cta__inner">
+        <div class="cta__content">
+          <p class="kicker" data-reveal>Пора выбирать</p>
+          <h2 class="display" id="cta-title" data-reveal>Подарите праздник, который можно <em>попробовать</em></h2>
+          <p class="cta__text" data-reveal>Загляните в каталог и выберите набор — а мы сделаем и упакуем его вручную. Если не можете определиться, напишите нам в сообщество: подскажем, что подойдёт вашему поводу и бюджету.</p>
+          <div class="cta__actions" data-reveal>
+            <a class="btn btn--gold btn--lg" href="https://vk.ru/club243371037" target="_blank" rel="noopener">
+              <span>Заказать в VK</span>
+              <img class="btn__arrow" src="assets/icons/arrow-up-right.svg" alt="" width="18" height="18">
+            </a>
+            <a class="btn btn--ghost" href="#sets">
+              <span>Вернуться к наборам</span>
+              <img src="assets/icons/arrow-down.svg" alt="" width="18" height="18">
+            </a>
+          </div>
+          <p class="cta__note" data-reveal>Ответим в сообщениях сообщества ВКонтакте — без корзины и лишних шагов.</p>
+        </div>
+        <div class="cta__visual" aria-hidden="true">
+          <div class="cta__mascot-wrap">
+            <img class="cta__mascot" src="assets/mascot.svg" alt="" width="320" height="384" loading="lazy">
+          </div>
+          <div class="cta__seal"><span>Новый год<br>2027</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= ПОДВАЛ ================= -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <a class="brand" href="#top" aria-label="Семейная мастерская Росс — наверх">
+          <img class="brand__mark" src="assets/logo-mark.svg" alt="" width="52" height="52">
+          <span class="brand__text">
+            <span class="brand__eyebrow">Семейная мастерская</span>
+            <span class="brand__name">Росс</span>
+          </span>
+        </a>
+        <p class="site-footer__slogan">Из нашей мастерской — под вашу ёлку</p>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Навигация в подвале">
+        <a href="#sets">Наборы</a>
+        <a href="#ingredients">Начинки</a>
+        <a href="#how">Как заказать</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+
+      <div class="site-footer__social">
+        <a class="site-footer__vk" href="https://vk.ru/club243371037" target="_blank" rel="noopener">
+          <img src="assets/icons/vk.svg" alt="" width="20" height="20">
+          <span>Мы во ВКонтакте</span>
+          <img class="site-footer__vk-arrow" src="assets/icons/arrow-up-right.svg" alt="" width="15" height="15">
+        </a>
+        <p>Все наборы сделаны и упакованы вручную.</p>
+      </div>
+    </div>
+
+    <div class="container site-footer__bottom">
+      <p>© 2026 Семейная мастерская Росс</p>
+      <p>Цены указаны за набор. Состав и оформление уточняйте в сообщениях сообщества.</p>
+      <!-- Telegram появится позже: добавьте ссылку в объект LINKS в js/main.js или отдельный якорь в футер. -->
+    </div>
+  </footer>
+
+  <!-- Кнопка «Наверх» -->
+  <button class="to-top" id="to-top" type="button" aria-label="Наверх">
+    <img src="assets/icons/arrow-down.svg" alt="" width="20" height="20">
+  </button>
+
+  <!-- ================= МОДАЛЬНОЕ ОКНО НАБОРА ================= -->
+  <dialog class="set-modal" id="set-modal" aria-labelledby="set-modal-title">
+    <div class="set-modal__inner">
+      <button class="set-modal__close" type="button" data-modal-close aria-label="Закрыть окно с описанием набора">
+        <img src="assets/icons/close.svg" alt="" width="20" height="20">
+      </button>
+      <div class="set-modal__media">
+        <picture id="set-modal-picture">
+          <source id="set-modal-source" type="image/webp" srcset="" sizes="(max-width: 900px) 92vw, 560px">
+          <img id="set-modal-img" src="" alt="" width="800" height="600" decoding="async">
+        </picture>
+        <span class="set-modal__badge" id="set-modal-badge"></span>
+        <span class="set-modal__qty" id="set-modal-qty"></span>
+      </div>
+      <div class="set-modal__body">
+        <p class="set-modal__eyebrow">Семейная мастерская Росс · ручная работа</p>
+        <h2 class="display set-modal__title" id="set-modal-title"></h2>
+        <p class="set-modal__tagline" id="set-modal-tagline"></p>
+        <p class="set-modal__desc" id="set-modal-desc"></p>
+
+        <div class="set-modal__details">
+          <h3>В набор входит</h3>
+          <ul id="set-modal-details"></ul>
+        </div>
+
+        <p class="set-modal__note">Цены указаны за набор. Точный состав и начинки уточняйте при заказе в сообществе. В составе могут быть орехи.</p>
+
+        <div class="set-modal__footer">
+          <div class="set-modal__price">
+            <span>Цена</span>
+            <strong id="set-modal-price"></strong>
+          </div>
+          <a class="btn btn--berry" id="set-modal-link" href="https://vk.ru/club243371037" target="_blank" rel="noopener">
+            <span>Заказать в VK</span>
+            <img class="btn__arrow" src="assets/icons/arrow-up-right.svg" alt="" width="18" height="18">
+          </a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ================= СКРИПТЫ ================= -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
