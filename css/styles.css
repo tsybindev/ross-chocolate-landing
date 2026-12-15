@@ -70,6 +70,7 @@ html.is-locked {
 body {
   margin: 0;
   min-width: 320px;
+  overflow-x: hidden;
   overflow-x: clip;
   background: var(--c-cream-100);
   color: var(--c-ink);
@@ -150,9 +151,20 @@ ol {
 }
 
 :focus-visible {
-  outline: 2px solid var(--c-gold-400);
-  outline-offset: 4px;
-  border-radius: 4px;
+  outline: 2px solid var(--c-berry-500);
+  outline-offset: 3px;
+  border-radius: 6px;
+  box-shadow: 0 0 0 5px rgba(255, 250, 242, 0.92);
+}
+
+.hero :focus-visible,
+.section--dark :focus-visible,
+.cta :focus-visible,
+.site-header :focus-visible,
+.site-footer :focus-visible,
+.mobile-menu :focus-visible {
+  outline-color: var(--c-gold-300);
+  box-shadow: 0 0 0 5px rgba(18, 8, 5, 0.88);
 }
 
 .skip-link {
@@ -378,6 +390,15 @@ ol {
 
 .btn--gold:hover {
   box-shadow: 0 22px 44px -16px rgba(231, 182, 109, 0.75);
+}
+
+.btn--gold img {
+  filter: brightness(0) saturate(100%);
+  opacity: 0.82;
+}
+
+.btn--gold:hover img {
+  opacity: 1;
 }
 
 .btn--berry {
@@ -731,7 +752,7 @@ ol {
 }
 
 .mobile-menu__note {
-  color: rgba(255, 243, 223, 0.55);
+  color: rgba(255, 243, 223, 0.68);
   font-size: 0.8rem;
   line-height: 1.6;
 }
@@ -1040,7 +1061,7 @@ ol {
 }
 
 .hero__facts span {
-  color: rgba(255, 243, 223, 0.58);
+  color: rgba(255, 243, 223, 0.7);
   font-size: 0.73rem;
   font-weight: 500;
   letter-spacing: 0.02em;
@@ -1162,7 +1183,7 @@ ol {
 
 .hero__stage-caption {
   margin-top: 4px;
-  color: rgba(255, 243, 223, 0.48);
+  color: rgba(255, 243, 223, 0.64);
   font-size: 0.7rem;
   font-weight: 500;
   letter-spacing: 0.16em;
@@ -1177,7 +1198,7 @@ ol {
   display: inline-flex;
   align-items: center;
   gap: 12px;
-  color: rgba(255, 243, 223, 0.52);
+  color: rgba(255, 243, 223, 0.64);
   font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0.16em;
@@ -1709,8 +1730,8 @@ ol {
 }
 
 .filters {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(4, auto);
   gap: 4px;
   padding: 6px;
   border: 1px solid var(--c-line-light);
@@ -1784,8 +1805,13 @@ ol {
   display: none !important;
 }
 
-.set-card.is-entering {
-  animation: card-in 0.5s var(--ease-out) backwards;
+.js .set-card.is-revealed {
+  animation: reveal-up 0.9s var(--ease-out) backwards;
+  animation-delay: var(--reveal-delay, 0ms);
+}
+
+.js .set-card.is-revealed.is-entering {
+  animation: card-in 0.45s var(--ease-out) backwards;
   animation-delay: var(--card-delay, 0ms);
 }
 
@@ -1843,7 +1869,7 @@ ol {
 }
 
 .set-card--portrait .set-card__media img {
-  object-position: 50% 35%;
+  object-position: 50% 65%;
 }
 
 .set-card__badge,
@@ -2248,6 +2274,15 @@ ol {
   height: 100%;
   min-height: 420px;
   object-fit: cover;
+}
+
+.set-modal__media.is-portrait {
+  background: #170a06;
+}
+
+.set-modal__media.is-portrait img {
+  object-fit: contain;
+  background: #170a06;
 }
 
 .set-modal__media::after {
@@ -2681,8 +2716,8 @@ ol {
 }
 
 .journey__brand {
-  color: rgba(255, 243, 223, 0.4);
-  font-size: 0.6rem;
+  color: rgba(255, 243, 223, 0.64);
+  font-size: 0.62rem;
   font-weight: 600;
   letter-spacing: 0.14em;
   line-height: 1.4;
@@ -3205,7 +3240,7 @@ ol {
 }
 
 .cta__note {
-  color: rgba(255, 243, 223, 0.5);
+  color: rgba(255, 243, 223, 0.64);
   font-size: 0.78rem;
   line-height: 1.6;
 }
@@ -3367,7 +3402,7 @@ ol {
 }
 
 .site-footer__social p {
-  color: rgba(255, 243, 223, 0.62);
+  color: rgba(255, 243, 223, 0.68);
   font-size: 0.78rem;
   line-height: 1.6;
 }
@@ -3379,7 +3414,7 @@ ol {
   gap: 8px 24px;
   padding-top: 22px;
   border-top: 1px solid rgba(255, 243, 223, 0.09);
-  color: rgba(255, 243, 223, 0.56);
+  color: rgba(255, 243, 223, 0.64);
   font-size: 0.72rem;
   line-height: 1.6;
 }
@@ -3425,6 +3460,40 @@ ol {
 }
 
 /* ---------- 20. Адаптив ---------- */
+@media (min-width: 941px) and (max-height: 840px) {
+  .hero {
+    padding-top: calc(var(--header-h) + 14px);
+    padding-bottom: 60px;
+  }
+
+  .hero__eyebrow {
+    margin-bottom: 16px;
+  }
+
+  .hero__title {
+    margin-bottom: 20px;
+    font-size: clamp(2.9rem, 5.3vw, 5rem);
+  }
+
+  .hero__lead {
+    margin-bottom: 22px;
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+
+  .hero__actions {
+    margin-bottom: 26px;
+  }
+
+  .hero__stage {
+    width: min(100%, 520px);
+  }
+
+  .hero__seal {
+    top: 3%;
+  }
+}
+
 @media (max-width: 1100px) {
   .site-nav {
     gap: 22px;
@@ -3825,15 +3894,16 @@ ol {
   }
 
   .filters {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     width: 100%;
     border-radius: 22px;
   }
 
   .filter {
-    flex: 1 1 auto;
     min-height: 38px;
-    padding: 8px 12px;
+    padding: 8px 10px;
     font-size: 0.76rem;
+    white-space: nowrap;
   }
 
   .catalog__grid {
@@ -4076,7 +4146,11 @@ ol {
 
   .site-footer {
     padding-top: 44px;
-    padding-bottom: 86px;
+    padding-bottom: 44px;
+  }
+
+  .to-top {
+    display: none;
   }
 
   .site-footer__inner {
@@ -4117,6 +4191,10 @@ ol {
 }
 
 @media (max-width: 520px) {
+  .filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .hero__actions,
   .cta__actions {
     flex-direction: column;
@@ -4207,12 +4285,6 @@ ol {
   }
 }
 
-@media (max-width: 380px) {
-  .filter {
-    flex: 1 1 42%;
-  }
-}
-
 /* ---------- 21. Уважение к настройкам движения ---------- */
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -4223,6 +4295,7 @@ ol {
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
@@ -4242,6 +4315,10 @@ ol {
 
   .js .hero__line > span {
     transform: none !important;
+  }
+
+  .faq-item::details-content {
+    transition-duration: 0.01ms !important;
   }
 
   .marquee__track {

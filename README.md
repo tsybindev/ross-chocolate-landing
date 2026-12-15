@@ -44,3 +44,22 @@ docs/                   — план, копирайт, инструкция п�
 ## Публикация
 
 См. [docs/PUBLISHING.md](docs/PUBLISHING.md). Репозиторий пока приватный, публикация страницы не включена.
+
+## Telegram
+
+Ссылка на Telegram пока не задана. Когда она появится, впишите её в `LINKS.telegram` в `js/main.js` — ссылка автоматически появится в подвале рядом с ВКонтакте. Подробнее — в [docs/PUBLISHING.md](docs/PUBLISHING.md).
+
+## 3D-сцена
+
+Исходник — `src/hero-scene.js`, сборка — `js/hero-scene.js` (Three.js, IIFE, без внешних CDN). Бандл подгружается лениво после загрузки страницы; пока он грузится или если WebGL недоступен, показывается fallback-фото набора. Пересборка:
+
+```bash
+npm install
+npm run build:hero
+```
+
+## Проверка
+
+- Адаптив и взаимодействия проверялись в Chrome (Playwright) на ширинах 1440, 1024, 820, 390 и 320 px.
+- Доступность — axe-core (WCAG 2.1 AA + best practices), ручная проверка клавиатуры и `prefers-reduced-motion`.
+- Отчёт независимого QA — [docs/QA-REPORT.md](docs/QA-REPORT.md).

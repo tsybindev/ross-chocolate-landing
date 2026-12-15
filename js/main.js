@@ -46,6 +46,32 @@
     return String(value).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
   }
 
+  function trapFocus(dialog) {
+    dialog.addEventListener('keydown', function (event) {
+      if (event.key !== 'Tab') return;
+
+      var focusable = $$(
+        'a[href], button:not([disabled]), summary, input, select, textarea, [tabindex]:not([tabindex="-1"])',
+        dialog
+      ).filter(function (el) {
+        return el.getClientRects().length > 0;
+      });
+      if (!focusable.length) return;
+
+      var first = focusable[0];
+      var last = focusable[focusable.length - 1];
+      var active = doc.activeElement;
+
+      if (event.shiftKey && (active === first || !dialog.contains(active))) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && (active === last || !dialog.contains(active))) {
+        event.preventDefault();
+        first.focus();
+      }
+    });
+  }
+
   /* ---------- 1. Шапка, прогресс скролла, кнопка «Наверх» ---------- */
   function initHeader() {
     var header = $('#site-header');
@@ -54,6 +80,8 @@
 
     var onScroll = rafThrottle(function () {
       var y = window.scrollY || window.pageYOffset || 0;
+      var docHeight = doc.documentElement.scrollHeight;
+      var nearBottom = y + window.innerHeight > docHeight - 320;
 
       if (header) {
         header.classList.toggle('is-scrolled', y > 24);
@@ -66,7 +94,7 @@
       }
 
       if (toTop) {
-        toTop.classList.toggle('is-visible', y > 720);
+        toTop.classList.toggle('is-visible', y > 720 && !nearBottom);
       }
     });
 
@@ -98,6 +126,8 @@
       }
       root.classList.add('is-locked');
       burger.setAttribute('aria-expanded', 'true');
+      var closeButton = $('[data-menu-close]', menu);
+      if (closeButton) closeButton.focus({ preventScroll: true });
     }
 
     function closeMenu() {
@@ -130,6 +160,8 @@
       root.classList.remove('is-locked');
       burger.setAttribute('aria-expanded', 'false');
     });
+
+    trapFocus(menu);
   }
 
   /* ---------- 3. Модальное окно набора ---------- */
@@ -147,6 +179,7 @@
     var linkEl = $('#set-modal-link');
     var imgEl = $('#set-modal-img');
     var sourceEl = $('#set-modal-source');
+    var mediaEl = $('.set-modal__media', modal);
     var closeBtn = $('[data-modal-close]', modal);
     var lastTrigger = null;
 
@@ -159,6 +192,12 @@
       var cardSource = $('.set-card__media source', card);
 
       if (imgEl && cardImg) {
+        if (mediaEl) {
+          mediaEl.classList.toggle(
+            'is-portrait',
+            card.classList.contains('set-card--portrait')
+          );
+        }
         if (sourceEl && cardSource) {
           sourceEl.srcset = cardSource.getAttribute('srcset') || '';
           sourceEl.sizes = '(max-width: 900px) 92vw, 560px';
@@ -193,7 +232,7 @@
         linkEl.href = LINKS.vk;
         linkEl.setAttribute(
           'aria-label',
-          'Заказать набор «' + (card.dataset.name || '') + '» во ВКонтакте'
+          'Заказать в VK — набор «' + (card.dataset.name || '') + '»'
         );
       }
     }
@@ -233,6 +272,8 @@
       lastTrigger = null;
     });
 
+    trapFocus(modal);
+
     $$('.set-card').forEach(function (card) {
       var moreBtn = $('[data-open-set]', card);
 
@@ -271,7 +312,7 @@
           card.classList.add('is-revealed');
           card.style.setProperty('--card-delay', visible * 45 + 'ms');
           window.requestAnimationFrame(function () {
-            card.classList.add('is-entering');
+            if (!card.hidden) card.classList.add('is-entering');
           });
           visible += 1;
         }
@@ -887,6 +928,10 @@
       script.src = 'js/hero-scene.js';
       script.async = true;
       script.dataset.heroScene = 'true';
+      script.addEventListener('error', function () {
+        canvas.classList.add('is-fallback');
+        sync();
+      });
       doc.body.appendChild(script);
     }
 
