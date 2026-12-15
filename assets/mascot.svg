@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480" role="img" aria-labelledby="mascot-mascotTitle mascot-mascotDesc">
+  <title id="mascot-mascotTitle">Шоколадный человечек «Росс»</title>
+  <desc id="mascot-mascotDesc">Пряничный человечек из тёмного шоколада в красном колпаке с белой опушкой и золотым помпоном, с красным шарфом, тремя пуговками-ягодами и золотой звездой в руке.</desc>
+
+  <defs>
+    <!-- Тёмный шоколад тела: единая градиентная заливка для всех частей, чтобы силуэт был бесшовным -->
+    <linearGradient id="mascot-chocoBody" gradientUnits="userSpaceOnUse" x1="96" y1="92" x2="304" y2="458">
+      <stop offset="0" stop-color="#A05F36"/>
+      <stop offset="0.2" stop-color="#7C4326"/>
+      <stop offset="0.48" stop-color="#5A2E1B"/>
+      <stop offset="0.76" stop-color="#3B1E12"/>
+      <stop offset="1" stop-color="#24120C"/>
+    </linearGradient>
+
+    <radialGradient id="mascot-glazeShine" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FFE9CC" stop-opacity="0.42"/>
+      <stop offset="0.55" stop-color="#FFDDB8" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#FFDDB8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="mascot-groundShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#24120C" stop-opacity="0.34"/>
+      <stop offset="0.6" stop-color="#24120C" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#24120C" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="mascot-cheekGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#E8615B" stop-opacity="0.7"/>
+      <stop offset="0.55" stop-color="#D23A3A" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#D23A3A" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="mascot-hatRed" gradientUnits="userSpaceOnUse" x1="158" y1="34" x2="292" y2="104">
+      <stop offset="0" stop-color="#E4544E"/>
+      <stop offset="0.4" stop-color="#C72E32"/>
+      <stop offset="0.78" stop-color="#A21C25"/>
+      <stop offset="1" stop-color="#7E131C"/>
+    </linearGradient>
+
+    <linearGradient id="mascot-furCream" gradientUnits="userSpaceOnUse" x1="142" y1="80" x2="260" y2="128">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.45" stop-color="#FFF3DF"/>
+      <stop offset="1" stop-color="#E6CDA8"/>
+    </linearGradient>
+
+    <radialGradient id="mascot-pomGold" gradientUnits="userSpaceOnUse" cx="293" cy="56" r="26">
+      <stop offset="0" stop-color="#FFF3D2"/>
+      <stop offset="0.4" stop-color="#F0C078"/>
+      <stop offset="0.78" stop-color="#D49A4E"/>
+      <stop offset="1" stop-color="#A96E2E"/>
+    </radialGradient>
+
+    <linearGradient id="mascot-scarfRed" gradientUnits="userSpaceOnUse" x1="146" y1="210" x2="256" y2="256">
+      <stop offset="0" stop-color="#E5514B"/>
+      <stop offset="0.45" stop-color="#C92F33"/>
+      <stop offset="1" stop-color="#8C1620"/>
+    </linearGradient>
+
+    <linearGradient id="mascot-scarfTailRed" gradientUnits="userSpaceOnUse" x1="150" y1="238" x2="180" y2="312">
+      <stop offset="0" stop-color="#D63C3C"/>
+      <stop offset="0.55" stop-color="#B3212B"/>
+      <stop offset="1" stop-color="#84141D"/>
+    </linearGradient>
+
+    <linearGradient id="mascot-scarfKnotRed" gradientUnits="userSpaceOnUse" x1="146" y1="224" x2="180" y2="252">
+      <stop offset="0" stop-color="#EA5C54"/>
+      <stop offset="0.5" stop-color="#C42B30"/>
+      <stop offset="1" stop-color="#8A151E"/>
+    </linearGradient>
+
+    <radialGradient id="mascot-berryRed" cx="35%" cy="28%" r="78%">
+      <stop offset="0" stop-color="#F27164"/>
+      <stop offset="0.32" stop-color="#D23A3A"/>
+      <stop offset="0.7" stop-color="#A61C25"/>
+      <stop offset="1" stop-color="#6B0E17"/>
+    </radialGradient>
+
+    <radialGradient id="mascot-buttonGold" cx="34%" cy="28%" r="80%">
+      <stop offset="0" stop-color="#FFF4D4"/>
+      <stop offset="0.38" stop-color="#F0C078"/>
+      <stop offset="0.76" stop-color="#D0964A"/>
+      <stop offset="1" stop-color="#A66B2B"/>
+    </radialGradient>
+
+    <linearGradient id="mascot-starGold" gradientUnits="userSpaceOnUse" x1="34" y1="250" x2="90" y2="306">
+      <stop offset="0" stop-color="#FFF2CB"/>
+      <stop offset="0.35" stop-color="#F0C078"/>
+      <stop offset="0.7" stop-color="#D89B4D"/>
+      <stop offset="1" stop-color="#B3752F"/>
+    </linearGradient>
+
+    <clipPath id="mascot-scarfTailClip">
+      <path d="M155 236 C148 258 144 280 146 303 L178 309 C176 285 178 262 186 242 Z"/>
+    </clipPath>
+
+    <!-- Четырёхлучевая искра -->
+    <path id="mascot-sparkle" d="M0 -10 C1.4 -3.6 3.6 -1.4 10 0 C3.6 1.4 1.4 3.6 0 10 C-1.4 3.6 -3.6 1.4 -10 0 C-3.6 -1.4 -1.4 -3.6 0 -10 Z"/>
+  </defs>
+
+  <!-- Мягкая тень под ногами -->
+  <ellipse cx="200" cy="462" rx="128" ry="15" fill="url(#mascot-groundShadow)"/>
+
+  <!-- Колпак: задняя часть, уходит за голову -->
+  <g id="mascot-hatCrown">
+    <path d="M149 100 C148 66 168 36 204 27 C236 20 270 34 297 58 C288 64 278 78 260 94 C226 86 186 88 149 100 Z"
+          fill="url(#mascot-hatRed)" stroke="#57101A" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M188 86 C198 64 222 50 254 50" fill="none" stroke="#7E121B" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+    <path d="M168 88 C172 66 184 48 202 38" fill="none" stroke="#F67C6F" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    <path d="M218 82 C236 76 256 72 276 70" fill="none" stroke="#8E1620" stroke-width="3" stroke-linecap="round" opacity="0.4"/>
+  </g>
+
+  <!-- Золотая звезда в левой руке (часть спрятана за ладонью) -->
+  <g id="mascot-starInHand">
+    <path d="M56.4 236.5 L61.1 257.3 L81.7 262.7 L63.4 273.6 L64.6 294.9 L48.6 280.8 L28.7 288.5 L37.1 268.9 L23.6 252.4 L44.9 254.4 Z"
+          fill="url(#mascot-starGold)" stroke="#7E4F1F" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M55.1 250.3 L57.9 262.3 L69.8 265.5 L59.2 271.8 L59.9 284.2 L50.6 276.1 L39.1 280.5 L43.9 269.1 L36.1 259.5 L48.4 260.6 Z"
+          fill="#FFF4D2" opacity="0.5"/>
+    <path d="M50 252 C51 258 53 260 59 261" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.75"/>
+  </g>
+
+  <!-- Тёмный контур всего тела: рисуется первым, заливки перекрывают внутренние швы -->
+  <g id="mascot-bodyOutline" fill="#1D0C07" stroke="#1D0C07" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M173 358 C165 385 158 410 155 432" fill="none" stroke-width="60"/>
+    <path d="M227 358 C235 385 242 410 245 432" fill="none" stroke-width="60"/>
+    <path d="M154 203 C128 216 126 250 132 288 C137 322 142 350 158 370 C173 388 227 388 242 370 C258 350 263 322 268 288 C274 250 272 216 246 203 Z" stroke-width="10"/>
+    <circle cx="200" cy="150" r="69" stroke-width="10"/>
+    <path d="M144 252 L74 304" fill="none" stroke-width="56"/>
+    <path d="M256 252 L326 304" fill="none" stroke-width="56"/>
+  </g>
+
+  <!-- Шоколадное тело -->
+  <g id="mascot-bodyFill">
+    <g id="mascot-legs" fill="none" stroke="url(#mascot-chocoBody)" stroke-linecap="round">
+      <path d="M173 358 C165 385 158 410 155 432" stroke-width="50"/>
+      <path d="M227 358 C235 385 242 410 245 432" stroke-width="50"/>
+    </g>
+    <path id="mascot-torso" d="M154 203 C128 216 126 250 132 288 C137 322 142 350 158 370 C173 388 227 388 242 370 C258 350 263 322 268 288 C274 250 272 216 246 203 Z" fill="url(#mascot-chocoBody)"/>
+    <circle id="mascot-head" cx="200" cy="150" r="64" fill="url(#mascot-chocoBody)"/>
+    <g id="mascot-arms" fill="none" stroke="url(#mascot-chocoBody)" stroke-linecap="round">
+      <path d="M144 252 L74 304" stroke-width="46"/>
+      <path d="M256 252 L326 304" stroke-width="46"/>
+    </g>
+  </g>
+
+  <!-- Мягкие блики глазури -->
+  <g id="mascot-glazeHighlights">
+    <ellipse cx="177" cy="126" rx="36" ry="20" transform="rotate(-24 177 126)" fill="url(#mascot-glazeShine)"/>
+    <path d="M153 124 C159 108 174 98 192 97" fill="none" stroke="#FFE7C9" stroke-width="5.5" stroke-linecap="round" opacity="0.52"/>
+    <circle cx="160" cy="111" r="3.6" fill="#FFEBD2" opacity="0.55"/>
+    <ellipse cx="168" cy="276" rx="17" ry="46" transform="rotate(11 168 276)" fill="url(#mascot-glazeShine)" opacity="0.8"/>
+    <path d="M155 250 C151 268 152 292 158 314" fill="none" stroke="#FFE4C4" stroke-width="5" stroke-linecap="round" opacity="0.22"/>
+    <path d="M134 244 L88 279" fill="none" stroke="#FFE4C4" stroke-width="7" stroke-linecap="round" opacity="0.26"/>
+    <path d="M266 244 L312 279" fill="none" stroke="#FFE4C4" stroke-width="7" stroke-linecap="round" opacity="0.2"/>
+    <path d="M161 376 C155 394 149 410 146 424" fill="none" stroke="#FFE4C4" stroke-width="8" stroke-linecap="round" opacity="0.2"/>
+    <path d="M239 376 C245 394 251 410 254 424" fill="none" stroke="#FFE4C4" stroke-width="8" stroke-linecap="round" opacity="0.16"/>
+    <circle cx="67" cy="293" r="3.2" fill="#FFE9CC" opacity="0.3"/>
+    <circle cx="333" cy="293" r="3.2" fill="#FFE9CC" opacity="0.24"/>
+  </g>
+
+  <!-- Белая шоколадная глазурь-зигзаг на ручках и ножках -->
+  <g id="mascot-whiteGlaze" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- мягкая тень под глазурью -->
+    <g stroke="#C9A77F" stroke-width="9" opacity="0.5" transform="translate(0 1.6)">
+      <path d="M112.2 295.6 L97.8 296.3 L102.6 282.7 L88.2 283.5 L93.1 269.9"/>
+      <path d="M306.9 269.9 L311.8 283.5 L297.4 282.7 L302.2 296.3 L287.8 295.6"/>
+      <path d="M177.5 409.3 L166.6 419.1 L161.5 405.4 L150.6 415.2 L145.4 401.6"/>
+      <path d="M254.6 401.6 L249.4 415.2 L238.5 405.4 L233.4 419.1 L222.5 409.3"/>
+    </g>
+    <g stroke="#FFF3DF" stroke-width="7.5">
+      <path d="M112.2 295.6 L97.8 296.3 L102.6 282.7 L88.2 283.5 L93.1 269.9"/>
+      <path d="M306.9 269.9 L311.8 283.5 L297.4 282.7 L302.2 296.3 L287.8 295.6"/>
+      <path d="M177.5 409.3 L166.6 419.1 L161.5 405.4 L150.6 415.2 L145.4 401.6"/>
+      <path d="M254.6 401.6 L249.4 415.2 L238.5 405.4 L233.4 419.1 L222.5 409.3"/>
+    </g>
+    <!-- маленькие капли белого шоколада на ладошках -->
+    <circle cx="67" cy="298" r="3.4" fill="#FFF3DF" stroke="none"/>
+    <circle cx="333" cy="298" r="3.4" fill="#FFF3DF" stroke="none"/>
+  </g>
+
+  <!-- Пуговки-ягодки: клюква и золото -->
+  <g id="mascot-buttons">
+    <g>
+      <circle cx="200" cy="273" r="14" fill="none" stroke="#E8B56B" stroke-width="2.4" opacity="0.9"/>
+      <circle cx="200" cy="273" r="11.5" fill="url(#mascot-berryRed)" stroke="#5E0D15" stroke-width="2"/>
+      <ellipse cx="196.4" cy="268.8" rx="3.7" ry="2.5" fill="#FFF6E6" opacity="0.68"/>
+    </g>
+    <g>
+      <circle cx="200" cy="308" r="14" fill="none" stroke="#F4E3C8" stroke-width="2.4" opacity="0.75"/>
+      <circle cx="200" cy="308" r="11.5" fill="url(#mascot-buttonGold)" stroke="#8A5A23" stroke-width="2"/>
+      <ellipse cx="196.4" cy="303.8" rx="3.7" ry="2.5" fill="#FFFFFF" opacity="0.7"/>
+    </g>
+    <g>
+      <circle cx="200" cy="343" r="14" fill="none" stroke="#E8B56B" stroke-width="2.4" opacity="0.9"/>
+      <circle cx="200" cy="343" r="11.5" fill="url(#mascot-berryRed)" stroke="#5E0D15" stroke-width="2"/>
+      <ellipse cx="196.4" cy="338.8" rx="3.7" ry="2.5" fill="#FFF6E6" opacity="0.68"/>
+    </g>
+  </g>
+
+  <!-- Красный шарф: свисающий конец, затем перехват и узел -->
+  <g id="mascot-scarf">
+    <path d="M155 236 C148 258 144 280 146 303 L178 309 C176 285 178 262 186 242 Z"
+          fill="url(#mascot-scarfTailRed)" stroke="#57101A" stroke-width="3" stroke-linejoin="round"/>
+    <g clip-path="url(#mascot-scarfTailClip)">
+      <path d="M140 282 L188 289 L188 296 L140 289 Z" fill="#F4E3C8"/>
+      <path d="M140 271 L188 278 L188 281 L140 274 Z" fill="#E8B56B" opacity="0.9"/>
+      <path d="M149 240 C154 252 156 262 156 272" fill="none" stroke="#F17369" stroke-width="4" stroke-linecap="round" opacity="0.4"/>
+    </g>
+    <path d="M155 236 C148 258 144 280 146 303 L178 309 C176 285 178 262 186 242 Z"
+          fill="none" stroke="#57101A" stroke-width="3" stroke-linejoin="round"/>
+    <!-- бахрома -->
+    <g stroke-linecap="round" stroke-width="4">
+      <path d="M150 305 L147 315" stroke="#F4E3C8"/>
+      <path d="M156 306 L154 317" stroke="#E8B56B"/>
+      <path d="M163 307 L162 318" stroke="#F4E3C8"/>
+      <path d="M170 308 L170 319" stroke="#E8B56B"/>
+      <path d="M176 310 L177 320" stroke="#F4E3C8"/>
+    </g>
+    <!-- перехват вокруг шеи -->
+    <path d="M143 212 C160 228 240 228 257 212 C263 220 262 234 254 240 C234 258 166 258 146 240 C138 234 137 220 143 212 Z"
+          fill="url(#mascot-scarfRed)" stroke="#57101A" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M151 223 C172 238 228 238 249 223" fill="none" stroke="#F37A6F" stroke-width="3.2" stroke-linecap="round" opacity="0.55"/>
+    <path d="M150 232 C172 247 228 247 250 232" fill="none" stroke="#7E121B" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+    <!-- узел -->
+    <ellipse cx="163" cy="238" rx="17" ry="13" transform="rotate(-18 163 238)" fill="url(#mascot-scarfKnotRed)" stroke="#57101A" stroke-width="3"/>
+    <path d="M153 233 C159 237 168 239 175 238" fill="none" stroke="#F37A6F" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  </g>
+
+  <!-- Лицо -->
+  <g id="mascot-face">
+    <ellipse cx="156" cy="181" rx="14" ry="9.5" fill="url(#mascot-cheekGlow)"/>
+    <ellipse cx="244" cy="181" rx="14" ry="9.5" fill="url(#mascot-cheekGlow)"/>
+    <!-- глазки-бусинки -->
+    <g id="mascot-eyes">
+      <circle cx="177" cy="158" r="8.5" fill="#1D0C07"/>
+      <circle cx="174" cy="154.8" r="2.9" fill="#FFF7EA"/>
+      <circle cx="180.3" cy="161.2" r="1.3" fill="#FFF7EA" opacity="0.55"/>
+      <circle cx="223" cy="158" r="8.5" fill="#1D0C07"/>
+      <circle cx="220" cy="154.8" r="2.9" fill="#FFF7EA"/>
+      <circle cx="226.3" cy="161.2" r="1.3" fill="#FFF7EA" opacity="0.55"/>
+    </g>
+    <!-- улыбка -->
+    <path d="M178 180 C186 195 214 195 222 180" fill="none" stroke="#2A120A" stroke-width="6" stroke-linecap="round"/>
+    <path d="M185 189 C192 196 208 196 215 189" fill="none" stroke="#8A4B2C" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+  </g>
+
+  <!-- Белая опушка колпака -->
+  <g id="mascot-hatBrim">
+    <path d="M136 104 C138 88 162 80 198 82 C232 80 258 86 263 100 C269 108 264 119 252 121 Q243 131 231 123 Q220 133 208 124 Q196 134 184 124 Q172 133 160 123 Q147 130 138 121 C128 118 131 108 136 104 Z"
+          fill="url(#mascot-furCream)" stroke="#C2A075" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M156 94 C153 101 153 108 156 114" fill="none" stroke="#D9BF99" stroke-width="2.4" stroke-linecap="round" opacity="0.8"/>
+    <path d="M187 89 C184 96 184 104 187 110" fill="none" stroke="#D9BF99" stroke-width="2.4" stroke-linecap="round" opacity="0.75"/>
+    <path d="M218 89 C221 96 221 104 218 110" fill="none" stroke="#D9BF99" stroke-width="2.4" stroke-linecap="round" opacity="0.75"/>
+    <path d="M246 94 C249 100 249 106 246 112" fill="none" stroke="#D9BF99" stroke-width="2.4" stroke-linecap="round" opacity="0.8"/>
+    <path d="M148 92 C160 85 180 82 198 83" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity="0.85"/>
+  </g>
+
+  <!-- Золотой помпон на кончике колпака -->
+  <g id="mascot-pompom">
+    <circle cx="298" cy="63" r="15.5" fill="url(#mascot-pomGold)" stroke="#8F5A22" stroke-width="2.8"/>
+    <path d="M288 58 C291 51 299 48 306 51" fill="none" stroke="#FFF6DD" stroke-width="3.2" stroke-linecap="round" opacity="0.8"/>
+    <path d="M289 69 C293 74 301 76 307 72" fill="none" stroke="#9A6428" stroke-width="2.4" stroke-linecap="round" opacity="0.5"/>
+    <circle cx="292" cy="57" r="2.2" fill="#FFFFFF" opacity="0.75"/>
+  </g>
+
+  <!-- Мелкие искры вокруг звезды -->
+  <g id="mascot-sparkles" fill="#F4D08E">
+    <use href="#mascot-sparkle" transform="translate(15 233) scale(0.58)" opacity="0.9"/>
+    <use href="#mascot-sparkle" transform="translate(96 236) scale(0.55)" opacity="0.85"/>
+    <use href="#mascot-sparkle" transform="translate(22 301) scale(0.42)" opacity="0.75"/>
+    <use href="#mascot-sparkle" transform="translate(344 132) scale(0.5)" opacity="0.7"/>
+  </g>
+</svg>

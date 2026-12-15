@@ -1,0 +1,564 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="ogTitle ogDesc">
+  <title id="ogTitle">Семейная мастерская Росс — новогодние наборы ручной работы</title>
+  <desc id="ogDesc">Обложка: на тёмном шоколадном фоне с золотым орнаментом — заголовок «Семейная мастерская Росс», подзаголовок «Новогодние наборы ручной работы», плашки «от 330 ₽» и «Новый год 2027», справа шоколадный человечек в колпаке с золотой звездой.</desc>
+
+  <defs>
+    <linearGradient id="ogBgBase" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B1E12"/>
+      <stop offset="0.45" stop-color="#2A140D"/>
+      <stop offset="1" stop-color="#170A06"/>
+    </linearGradient>
+
+    <radialGradient id="ogGlowRight" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#D9A45C" stop-opacity="0.34"/>
+      <stop offset="0.34" stop-color="#8A4D2B" stop-opacity="0.4"/>
+      <stop offset="0.68" stop-color="#5A2E1B" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#5A2E1B" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="ogGlowLeft" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#E8B56B" stop-opacity="0.16"/>
+      <stop offset="0.55" stop-color="#C98F45" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#C98F45" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="ogTitleGold" gradientUnits="userSpaceOnUse" x1="82" y1="310" x2="320" y2="394">
+      <stop offset="0" stop-color="#FFF3D2"/>
+      <stop offset="0.32" stop-color="#F4C988"/>
+      <stop offset="0.68" stop-color="#E8B56B"/>
+      <stop offset="1" stop-color="#C98F45"/>
+    </linearGradient>
+
+    <linearGradient id="ogPriceGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FCE7BC"/>
+      <stop offset="0.5" stop-color="#E8B56B"/>
+      <stop offset="1" stop-color="#C98F45"/>
+    </linearGradient>
+
+    <linearGradient id="ogDividerGold" gradientUnits="userSpaceOnUse" x1="110" y1="0" x2="404" y2="0">
+      <stop offset="0" stop-color="#E8B56B" stop-opacity="0.95"/>
+      <stop offset="0.65" stop-color="#E8B56B" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#E8B56B" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="ogOrnGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF1C9"/>
+      <stop offset="0.35" stop-color="#E8B56B"/>
+      <stop offset="0.72" stop-color="#C98F45"/>
+      <stop offset="1" stop-color="#EDBB73"/>
+    </linearGradient>
+
+    <radialGradient id="ogOrnRed" cx="34%" cy="28%" r="82%">
+      <stop offset="0" stop-color="#F27164"/>
+      <stop offset="0.34" stop-color="#D23A3A"/>
+      <stop offset="0.72" stop-color="#A61C25"/>
+      <stop offset="1" stop-color="#640C15"/>
+    </radialGradient>
+
+    <radialGradient id="ogOrnGoldBall" cx="34%" cy="28%" r="82%">
+      <stop offset="0" stop-color="#FFF6DD"/>
+      <stop offset="0.36" stop-color="#F0C078"/>
+      <stop offset="0.74" stop-color="#C98F45"/>
+      <stop offset="1" stop-color="#916022"/>
+    </radialGradient>
+
+    <radialGradient id="ogVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="0.55" stop-color="#120704" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0E0503" stop-opacity="0.55"/>
+    </radialGradient>
+
+    <filter id="ogTextShadow" x="-10%" y="-15%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#100704" flood-opacity="0.55"/>
+    </filter>
+
+    <path id="ogStar4" d="M0 -10 C1.4 -3.6 3.6 -1.4 10 0 C3.6 1.4 1.4 3.6 0 10 C-1.4 3.6 -3.6 1.4 -10 0 C-3.6 -1.4 -1.4 -3.6 0 -10 Z"/>
+
+    <!-- Тонкая снежинка для фона -->
+    <g id="ogSnowflake" fill="none" stroke="#E8B56B" stroke-width="1.4" stroke-linecap="round" vector-effect="non-scaling-stroke">
+      <g id="ogFlakeArm">
+        <path d="M0 0 L0 -46"/>
+        <path d="M0 -27 L-9 -36 M0 -27 L9 -36"/>
+        <path d="M0 -37 L-6 -43 M0 -37 L6 -43"/>
+        <path d="M0 -15 L-6 -21 M0 -15 L6 -21"/>
+      </g>
+      <use href="#ogFlakeArm" transform="rotate(60)"/>
+      <use href="#ogFlakeArm" transform="rotate(120)"/>
+      <use href="#ogFlakeArm" transform="rotate(180)"/>
+      <use href="#ogFlakeArm" transform="rotate(240)"/>
+      <use href="#ogFlakeArm" transform="rotate(300)"/>
+    </g>
+  </defs>
+
+  <!-- Фон -->
+  <g id="ogBackground">
+    <rect width="1200" height="630" fill="url(#ogBgBase)"/>
+    <circle cx="930" cy="326" r="390" fill="url(#ogGlowRight)"/>
+    <circle cx="90" cy="20" r="430" fill="url(#ogGlowLeft)"/>
+    <rect width="1200" height="630" fill="url(#ogVignette)"/>
+
+    <!-- Крупный полупрозрачный узор за маскотом -->
+    <use href="#ogSnowflake" transform="translate(1002 308) scale(4.2)" opacity="0.055"/>
+    <use href="#ogSnowflake" transform="translate(760 512) scale(1.25)" opacity="0.13"/>
+    <use href="#ogSnowflake" transform="translate(1140 556) scale(1.0)" opacity="0.15"/>
+    <use href="#ogSnowflake" transform="translate(700 90) scale(0.9)" opacity="0.13"/>
+    <use href="#ogSnowflake" transform="translate(1150 222) scale(0.75)" opacity="0.14"/>
+    <use href="#ogSnowflake" transform="translate(678 386) scale(0.62)" opacity="0.11"/>
+
+    <!-- Золотые звёзды и крупинки -->
+    <g id="ogStars" fill="#E8B56B">
+      <use href="#ogStar4" transform="translate(672 138) scale(0.7)" opacity="0.85"/>
+      <use href="#ogStar4" transform="translate(700 184) scale(0.38)" opacity="0.7"/>
+      <use href="#ogStar4" transform="translate(1170 256) scale(0.55)" opacity="0.8"/>
+      <use href="#ogStar4" transform="translate(684 468) scale(0.5)" opacity="0.75"/>
+      <use href="#ogStar4" transform="translate(864 74) scale(0.5)" opacity="0.75"/>
+      <use href="#ogStar4" transform="translate(1084 56) scale(0.42)" opacity="0.7"/>
+      <use href="#ogStar4" transform="translate(728 566) scale(0.45)" opacity="0.65"/>
+      <circle cx="712" cy="112" r="1.8" opacity="0.7"/>
+      <circle cx="1154" cy="176" r="2" opacity="0.65"/>
+      <circle cx="692" cy="330" r="1.6" opacity="0.55"/>
+      <circle cx="1166" cy="392" r="2.2" opacity="0.6"/>
+      <circle cx="894" cy="60" r="1.7" opacity="0.65"/>
+      <circle cx="1072" cy="588" r="1.8" opacity="0.55"/>
+      <circle cx="742" cy="598" r="1.5" opacity="0.5"/>
+    </g>
+  </g>
+
+  <!-- Декоративные кольца и рамка -->
+  <g id="ogHalo" fill="none">
+    <circle cx="930" cy="326" r="244" stroke="#E8B56B" stroke-width="1.5" opacity="0.3"/>
+    <circle cx="930" cy="326" r="218" stroke="#F4E3C8" stroke-width="1.2" opacity="0.14" stroke-dasharray="1.5 9" stroke-linecap="round"/>
+    <circle cx="930" cy="326" r="192" stroke="#E8B56B" stroke-width="1" opacity="0.1"/>
+  </g>
+
+  <g id="ogFrame">
+    <rect x="24" y="24" width="1152" height="582" rx="30" fill="none" stroke="#E8B56B" stroke-width="1.6" opacity="0.5"/>
+    <rect x="36" y="36" width="1128" height="558" rx="22" fill="none" stroke="#E8B56B" stroke-width="1" opacity="0.2"/>
+    <use href="#ogStar4" transform="translate(36 36) scale(0.55)" fill="#E8B56B" opacity="0.85"/>
+    <use href="#ogStar4" transform="translate(1164 36) scale(0.55)" fill="#E8B56B" opacity="0.85"/>
+    <use href="#ogStar4" transform="translate(36 594) scale(0.55)" fill="#E8B56B" opacity="0.85"/>
+    <use href="#ogStar4" transform="translate(1164 594) scale(0.55)" fill="#E8B56B" opacity="0.85"/>
+  </g>
+
+  <!-- Ёлочные шары на подвесах -->
+  <g id="ogOrnaments">
+    <!-- красный шар справа -->
+    <line x1="1120" y1="24" x2="1120" y2="87" stroke="#E8B56B" stroke-width="1.4" opacity="0.65"/>
+    <circle cx="1120" cy="91" r="4.6" fill="none" stroke="url(#ogOrnGold)" stroke-width="1.9"/>
+    <path d="M1112.5 95 L1127.5 95 L1130.2 105 C1126 107.4 1114 107.4 1109.8 105 Z" fill="url(#ogOrnGold)" stroke="#6B3F1A" stroke-width="1.4" stroke-linejoin="round"/>
+    <circle cx="1120" cy="132" r="26" fill="url(#ogOrnRed)" stroke="#6B3F1A" stroke-width="4.2"/>
+    <circle cx="1120" cy="132" r="26" fill="none" stroke="url(#ogOrnGold)" stroke-width="2.4"/>
+    <path d="M1096 126 C1110 136 1130 136 1144 126" fill="none" stroke="#E8B56B" stroke-width="2.6" opacity="0.9"/>
+    <path d="M1098 143 C1112 135 1130 135 1143 142" fill="none" stroke="#E8B56B" stroke-width="1.8" opacity="0.7"/>
+    <path d="M1102 121 C1106 113 1114 109 1122 109" fill="none" stroke="#FFE9CC" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+    <circle cx="1108" cy="116" r="2.4" fill="#FFF4DC" opacity="0.65"/>
+
+    <!-- золотой шар слева от маскота -->
+    <line x1="754" y1="24" x2="754" y2="77" stroke="#E8B56B" stroke-width="1.2" opacity="0.65"/>
+    <circle cx="754" cy="79.8" r="2.8" fill="none" stroke="url(#ogOrnGold)" stroke-width="1.5"/>
+    <path d="M749.5 82.2 L758.5 82.2 L760.1 88.2 C757.6 89.7 750.4 89.7 747.9 88.2 Z" fill="url(#ogOrnGold)" stroke="#6B3F1A" stroke-width="1.1" stroke-linejoin="round"/>
+    <circle cx="754" cy="104.4" r="15.6" fill="url(#ogOrnGoldBall)" stroke="#6B3F1A" stroke-width="2.8"/>
+    <circle cx="754" cy="104.4" r="15.6" fill="none" stroke="url(#ogOrnGold)" stroke-width="1.6"/>
+    <path d="M740 102 C747 107 761 107 768 102" fill="none" stroke="#8A5A23" stroke-width="1.6" opacity="0.55"/>
+    <path d="M743 99 C746 93 752 90.5 758 90.5" fill="none" stroke="#FFE9CC" stroke-width="2.2" stroke-linecap="round" opacity="0.6"/>
+  </g>
+
+  <!-- Маскот: содержимое assets/mascot.svg, встроенное группой -->
+  <g id="ogMascot" transform="translate(714 62) scale(1.1)">
+<defs>
+    <!-- Тёмный шоколад тела: единая градиентная заливка для всех частей, чтобы силуэт был бесшовным -->
+    <linearGradient id="ogm-mascot-chocoBody" gradientUnits="userSpaceOnUse" x1="96" y1="92" x2="304" y2="458">
+      <stop offset="0" stop-color="#A05F36"/>
+      <stop offset="0.2" stop-color="#7C4326"/>
+      <stop offset="0.48" stop-color="#5A2E1B"/>
+      <stop offset="0.76" stop-color="#3B1E12"/>
+      <stop offset="1" stop-color="#24120C"/>
+    </linearGradient>
+
+    <radialGradient id="ogm-mascot-glazeShine" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FFE9CC" stop-opacity="0.42"/>
+      <stop offset="0.55" stop-color="#FFDDB8" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#FFDDB8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="ogm-mascot-groundShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#24120C" stop-opacity="0.34"/>
+      <stop offset="0.6" stop-color="#24120C" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#24120C" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="ogm-mascot-cheekGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#E8615B" stop-opacity="0.7"/>
+      <stop offset="0.55" stop-color="#D23A3A" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#D23A3A" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="ogm-mascot-hatRed" gradientUnits="userSpaceOnUse" x1="158" y1="34" x2="292" y2="104">
+      <stop offset="0" stop-color="#E4544E"/>
+      <stop offset="0.4" stop-color="#C72E32"/>
+      <stop offset="0.78" stop-color="#A21C25"/>
+      <stop offset="1" stop-color="#7E131C"/>
+    </linearGradient>
+
+    <linearGradient id="ogm-mascot-furCream" gradientUnits="userSpaceOnUse" x1="142" y1="80" x2="260" y2="128">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.45" stop-color="#FFF3DF"/>
+      <stop offset="1" stop-color="#E6CDA8"/>
+    </linearGradient>
+
+    <radialGradient id="ogm-mascot-pomGold" gradientUnits="userSpaceOnUse" cx="293" cy="56" r="26">
+      <stop offset="0" stop-color="#FFF3D2"/>
+      <stop offset="0.4" stop-color="#F0C078"/>
+      <stop offset="0.78" stop-color="#D49A4E"/>
+      <stop offset="1" stop-color="#A96E2E"/>
+    </radialGradient>
+
+    <linearGradient id="ogm-mascot-scarfRed" gradientUnits="userSpaceOnUse" x1="146" y1="210" x2="256" y2="256">
+      <stop offset="0" stop-color="#E5514B"/>
+      <stop offset="0.45" stop-color="#C92F33"/>
+      <stop offset="1" stop-color="#8C1620"/>
+    </linearGradient>
+
+    <linearGradient id="ogm-mascot-scarfTailRed" gradientUnits="userSpaceOnUse" x1="150" y1="238" x2="180" y2="312">
+      <stop offset="0" stop-color="#D63C3C"/>
+      <stop offset="0.55" stop-color="#B3212B"/>
+      <stop offset="1" stop-color="#84141D"/>
+    </linearGradient>
+
+    <linearGradient id="ogm-mascot-scarfKnotRed" gradientUnits="userSpaceOnUse" x1="146" y1="224" x2="180" y2="252">
+      <stop offset="0" stop-color="#EA5C54"/>
+      <stop offset="0.5" stop-color="#C42B30"/>
+      <stop offset="1" stop-color="#8A151E"/>
+    </linearGradient>
+
+    <radialGradient id="ogm-mascot-berryRed" cx="35%" cy="28%" r="78%">
+      <stop offset="0" stop-color="#F27164"/>
+      <stop offset="0.32" stop-color="#D23A3A"/>
+      <stop offset="0.7" stop-color="#A61C25"/>
+      <stop offset="1" stop-color="#6B0E17"/>
+    </radialGradient>
+
+    <radialGradient id="ogm-mascot-buttonGold" cx="34%" cy="28%" r="80%">
+      <stop offset="0" stop-color="#FFF4D4"/>
+      <stop offset="0.38" stop-color="#F0C078"/>
+      <stop offset="0.76" stop-color="#D0964A"/>
+      <stop offset="1" stop-color="#A66B2B"/>
+    </radialGradient>
+
+    <linearGradient id="ogm-mascot-starGold" gradientUnits="userSpaceOnUse" x1="34" y1="250" x2="90" y2="306">
+      <stop offset="0" stop-color="#FFF2CB"/>
+      <stop offset="0.35" stop-color="#F0C078"/>
+      <stop offset="0.7" stop-color="#D89B4D"/>
+      <stop offset="1" stop-color="#B3752F"/>
+    </linearGradient>
+
+    <clipPath id="ogm-mascot-scarfTailClip">
+      <path d="M155 236 C148 258 144 280 146 303 L178 309 C176 285 178 262 186 242 Z"/>
+    </clipPath>
+
+    <!-- Четырёхлучевая искра -->
+    <path id="ogm-mascot-sparkle" d="M0 -10 C1.4 -3.6 3.6 -1.4 10 0 C3.6 1.4 1.4 3.6 0 10 C-1.4 3.6 -3.6 1.4 -10 0 C-3.6 -1.4 -1.4 -3.6 0 -10 Z"/>
+  </defs>
+
+  <!-- Мягкая тень под ногами -->
+  <ellipse cx="200" cy="462" rx="128" ry="15" fill="url(#ogm-mascot-groundShadow)"/>
+
+  <!-- Колпак: задняя часть, уходит за голову -->
+  <g id="ogm-mascot-hatCrown">
+    <path d="M149 100 C148 66 168 36 204 27 C236 20 270 34 297 58 C288 64 278 78 260 94 C226 86 186 88 149 100 Z"
+          fill="url(#ogm-mascot-hatRed)" stroke="#57101A" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M188 86 C198 64 222 50 254 50" fill="none" stroke="#7E121B" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+    <path d="M168 88 C172 66 184 48 202 38" fill="none" stroke="#F67C6F" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    <path d="M218 82 C236 76 256 72 276 70" fill="none" stroke="#8E1620" stroke-width="3" stroke-linecap="round" opacity="0.4"/>
+  </g>
+
+  <!-- Золотая звезда в левой руке (часть спрятана за ладонью) -->
+  <g id="ogm-mascot-starInHand">
+    <path d="M56.4 236.5 L61.1 257.3 L81.7 262.7 L63.4 273.6 L64.6 294.9 L48.6 280.8 L28.7 288.5 L37.1 268.9 L23.6 252.4 L44.9 254.4 Z"
+          fill="url(#ogm-mascot-starGold)" stroke="#7E4F1F" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M55.1 250.3 L57.9 262.3 L69.8 265.5 L59.2 271.8 L59.9 284.2 L50.6 276.1 L39.1 280.5 L43.9 269.1 L36.1 259.5 L48.4 260.6 Z"
+          fill="#FFF4D2" opacity="0.5"/>
+    <path d="M50 252 C51 258 53 260 59 261" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.75"/>
+  </g>
+
+  <!-- Тёмный контур всего тела: рисуется первым, заливки перекрывают внутренние швы -->
+  <g id="ogm-mascot-bodyOutline" fill="#1D0C07" stroke="#1D0C07" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M173 358 C165 385 158 410 155 432" fill="none" stroke-width="60"/>
+    <path d="M227 358 C235 385 242 410 245 432" fill="none" stroke-width="60"/>
+    <path d="M154 203 C128 216 126 250 132 288 C137 322 142 350 158 370 C173 388 227 388 242 370 C258 350 263 322 268 288 C274 250 272 216 246 203 Z" stroke-width="10"/>
+    <circle cx="200" cy="150" r="69" stroke-width="10"/>
+    <path d="M144 252 L74 304" fill="none" stroke-width="56"/>
+    <path d="M256 252 L326 304" fill="none" stroke-width="56"/>
+  </g>
+
+  <!-- Шоколадное тело -->
+  <g id="ogm-mascot-bodyFill">
+    <g id="ogm-mascot-legs" fill="none" stroke="url(#ogm-mascot-chocoBody)" stroke-linecap="round">
+      <path d="M173 358 C165 385 158 410 155 432" stroke-width="50"/>
+      <path d="M227 358 C235 385 242 410 245 432" stroke-width="50"/>
+    </g>
+    <path id="ogm-mascot-torso" d="M154 203 C128 216 126 250 132 288 C137 322 142 350 158 370 C173 388 227 388 242 370 C258 350 263 322 268 288 C274 250 272 216 246 203 Z" fill="url(#ogm-mascot-chocoBody)"/>
+    <circle id="ogm-mascot-head" cx="200" cy="150" r="64" fill="url(#ogm-mascot-chocoBody)"/>
+    <g id="ogm-mascot-arms" fill="none" stroke="url(#ogm-mascot-chocoBody)" stroke-linecap="round">
+      <path d="M144 252 L74 304" stroke-width="46"/>
+      <path d="M256 252 L326 304" stroke-width="46"/>
+    </g>
+  </g>
+
+  <!-- Мягкие блики глазури -->
+  <g id="ogm-mascot-glazeHighlights">
+    <ellipse cx="177" cy="126" rx="36" ry="20" transform="rotate(-24 177 126)" fill="url(#ogm-mascot-glazeShine)"/>
+    <path d="M153 124 C159 108 174 98 192 97" fill="none" stroke="#FFE7C9" stroke-width="5.5" stroke-linecap="round" opacity="0.52"/>
+    <circle cx="160" cy="111" r="3.6" fill="#FFEBD2" opacity="0.55"/>
+    <ellipse cx="168" cy="276" rx="17" ry="46" transform="rotate(11 168 276)" fill="url(#ogm-mascot-glazeShine)" opacity="0.8"/>
+    <path d="M155 250 C151 268 152 292 158 314" fill="none" stroke="#FFE4C4" stroke-width="5" stroke-linecap="round" opacity="0.22"/>
+    <path d="M134 244 L88 279" fill="none" stroke="#FFE4C4" stroke-width="7" stroke-linecap="round" opacity="0.26"/>
+    <path d="M266 244 L312 279" fill="none" stroke="#FFE4C4" stroke-width="7" stroke-linecap="round" opacity="0.2"/>
+    <path d="M161 376 C155 394 149 410 146 424" fill="none" stroke="#FFE4C4" stroke-width="8" stroke-linecap="round" opacity="0.2"/>
+    <path d="M239 376 C245 394 251 410 254 424" fill="none" stroke="#FFE4C4" stroke-width="8" stroke-linecap="round" opacity="0.16"/>
+    <circle cx="67" cy="293" r="3.2" fill="#FFE9CC" opacity="0.3"/>
+    <circle cx="333" cy="293" r="3.2" fill="#FFE9CC" opacity="0.24"/>
+  </g>
+
+  <!-- Белая шоколадная глазурь-зигзаг на ручках и ножках -->
+  <g id="ogm-mascot-whiteGlaze" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- мягкая тень под глазурью -->
+    <g stroke="#C9A77F" stroke-width="9" opacity="0.5" transform="translate(0 1.6)">
+      <path d="M112.2 295.6 L97.8 296.3 L102.6 282.7 L88.2 283.5 L93.1 269.9"/>
+      <path d="M306.9 269.9 L311.8 283.5 L297.4 282.7 L302.2 296.3 L287.8 295.6"/>
+      <path d="M177.5 409.3 L166.6 419.1 L161.5 405.4 L150.6 415.2 L145.4 401.6"/>
+      <path d="M254.6 401.6 L249.4 415.2 L238.5 405.4 L233.4 419.1 L222.5 409.3"/>
+    </g>
+    <g stroke="#FFF3DF" stroke-width="7.5">
+      <path d="M112.2 295.6 L97.8 296.3 L102.6 282.7 L88.2 283.5 L93.1 269.9"/>
+      <path d="M306.9 269.9 L311.8 283.5 L297.4 282.7 L302.2 296.3 L287.8 295.6"/>
+      <path d="M177.5 409.3 L166.6 419.1 L161.5 405.4 L150.6 415.2 L145.4 401.6"/>
+      <path d="M254.6 401.6 L249.4 415.2 L238.5 405.4 L233.4 419.1 L222.5 409.3"/>
+    </g>
+    <!-- маленькие капли белого шоколада на ладошках -->
+    <circle cx="67" cy="298" r="3.4" fill="#FFF3DF" stroke="none"/>
+    <circle cx="333" cy="298" r="3.4" fill="#FFF3DF" stroke="none"/>
+  </g>
+
+  <!-- Пуговки-ягодки: клюква и золото -->
+  <g id="ogm-mascot-buttons">
+    <g>
+      <circle cx="200" cy="273" r="14" fill="none" stroke="#E8B56B" stroke-width="2.4" opacity="0.9"/>
+      <circle cx="200" cy="273" r="11.5" fill="url(#ogm-mascot-berryRed)" stroke="#5E0D15" stroke-width="2"/>
+      <ellipse cx="196.4" cy="268.8" rx="3.7" ry="2.5" fill="#FFF6E6" opacity="0.68"/>
+    </g>
+    <g>
+      <circle cx="200" cy="308" r="14" fill="none" stroke="#F4E3C8" stroke-width="2.4" opacity="0.75"/>
+      <circle cx="200" cy="308" r="11.5" fill="url(#ogm-mascot-buttonGold)" stroke="#8A5A23" stroke-width="2"/>
+      <ellipse cx="196.4" cy="303.8" rx="3.7" ry="2.5" fill="#FFFFFF" opacity="0.7"/>
+    </g>
+    <g>
+      <circle cx="200" cy="343" r="14" fill="none" stroke="#E8B56B" stroke-width="2.4" opacity="0.9"/>
+      <circle cx="200" cy="343" r="11.5" fill="url(#ogm-mascot-berryRed)" stroke="#5E0D15" stroke-width="2"/>
+      <ellipse cx="196.4" cy="338.8" rx="3.7" ry="2.5" fill="#FFF6E6" opacity="0.68"/>
+    </g>
+  </g>
+
+  <!-- Красный шарф: свисающий конец, затем перехват и узел -->
+  <g id="ogm-mascot-scarf">
+    <path d="M155 236 C148 258 144 280 146 303 L178 309 C176 285 178 262 186 242 Z"
+          fill="url(#ogm-mascot-scarfTailRed)" stroke="#57101A" stroke-width="3" stroke-linejoin="round"/>
+    <g clip-path="url(#ogm-mascot-scarfTailClip)">
+      <path d="M140 282 L188 289 L188 296 L140 289 Z" fill="#F4E3C8"/>
+      <path d="M140 271 L188 278 L188 281 L140 274 Z" fill="#E8B56B" opacity="0.9"/>
+      <path d="M149 240 C154 252 156 262 156 272" fill="none" stroke="#F17369" stroke-width="4" stroke-linecap="round" opacity="0.4"/>
+    </g>
+    <path d="M155 236 C148 258 144 280 146 303 L178 309 C176 285 178 262 186 242 Z"
+          fill="none" stroke="#57101A" stroke-width="3" stroke-linejoin="round"/>
+    <!-- бахрома -->
+    <g stroke-linecap="round" stroke-width="4">
+      <path d="M150 305 L147 315" stroke="#F4E3C8"/>
+      <path d="M156 306 L154 317" stroke="#E8B56B"/>
+      <path d="M163 307 L162 318" stroke="#F4E3C8"/>
+      <path d="M170 308 L170 319" stroke="#E8B56B"/>
+      <path d="M176 310 L177 320" stroke="#F4E3C8"/>
+    </g>
+    <!-- перехват вокруг шеи -->
+    <path d="M143 212 C160 228 240 228 257 212 C263 220 262 234 254 240 C234 258 166 258 146 240 C138 234 137 220 143 212 Z"
+          fill="url(#ogm-mascot-scarfRed)" stroke="#57101A" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M151 223 C172 238 228 238 249 223" fill="none" stroke="#F37A6F" stroke-width="3.2" stroke-linecap="round" opacity="0.55"/>
+    <path d="M150 232 C172 247 228 247 250 232" fill="none" stroke="#7E121B" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+    <!-- узел -->
+    <ellipse cx="163" cy="238" rx="17" ry="13" transform="rotate(-18 163 238)" fill="url(#ogm-mascot-scarfKnotRed)" stroke="#57101A" stroke-width="3"/>
+    <path d="M153 233 C159 237 168 239 175 238" fill="none" stroke="#F37A6F" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  </g>
+
+  <!-- Лицо -->
+  <g id="ogm-mascot-face">
+    <ellipse cx="156" cy="181" rx="14" ry="9.5" fill="url(#ogm-mascot-cheekGlow)"/>
+    <ellipse cx="244" cy="181" rx="14" ry="9.5" fill="url(#ogm-mascot-cheekGlow)"/>
+    <!-- глазки-бусинки -->
+    <g id="ogm-mascot-eyes">
+      <circle cx="177" cy="158" r="8.5" fill="#1D0C07"/>
+      <circle cx="174" cy="154.8" r="2.9" fill="#FFF7EA"/>
+      <circle cx="180.3" cy="161.2" r="1.3" fill="#FFF7EA" opacity="0.55"/>
+      <circle cx="223" cy="158" r="8.5" fill="#1D0C07"/>
+      <circle cx="220" cy="154.8" r="2.9" fill="#FFF7EA"/>
+      <circle cx="226.3" cy="161.2" r="1.3" fill="#FFF7EA" opacity="0.55"/>
+    </g>
+    <!-- улыбка -->
+    <path d="M178 180 C186 195 214 195 222 180" fill="none" stroke="#2A120A" stroke-width="6" stroke-linecap="round"/>
+    <path d="M185 189 C192 196 208 196 215 189" fill="none" stroke="#8A4B2C" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+  </g>
+
+  <!-- Белая опушка колпака -->
+  <g id="ogm-mascot-hatBrim">
+    <path d="M136 104 C138 88 162 80 198 82 C232 80 258 86 263 100 C269 108 264 119 252 121 Q243 131 231 123 Q220 133 208 124 Q196 134 184 124 Q172 133 160 123 Q147 130 138 121 C128 118 131 108 136 104 Z"
+          fill="url(#ogm-mascot-furCream)" stroke="#C2A075" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M156 94 C153 101 153 108 156 114" fill="none" stroke="#D9BF99" stroke-width="2.4" stroke-linecap="round" opacity="0.8"/>
+    <path d="M187 89 C184 96 184 104 187 110" fill="none" stroke="#D9BF99" stroke-width="2.4" stroke-linecap="round" opacity="0.75"/>
+    <path d="M218 89 C221 96 221 104 218 110" fill="none" stroke="#D9BF99" stroke-width="2.4" stroke-linecap="round" opacity="0.75"/>
+    <path d="M246 94 C249 100 249 106 246 112" fill="none" stroke="#D9BF99" stroke-width="2.4" stroke-linecap="round" opacity="0.8"/>
+    <path d="M148 92 C160 85 180 82 198 83" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity="0.85"/>
+  </g>
+
+  <!-- Золотой помпон на кончике колпака -->
+  <g id="ogm-mascot-pompom">
+    <circle cx="298" cy="63" r="15.5" fill="url(#ogm-mascot-pomGold)" stroke="#8F5A22" stroke-width="2.8"/>
+    <path d="M288 58 C291 51 299 48 306 51" fill="none" stroke="#FFF6DD" stroke-width="3.2" stroke-linecap="round" opacity="0.8"/>
+    <path d="M289 69 C293 74 301 76 307 72" fill="none" stroke="#9A6428" stroke-width="2.4" stroke-linecap="round" opacity="0.5"/>
+    <circle cx="292" cy="57" r="2.2" fill="#FFFFFF" opacity="0.75"/>
+  </g>
+
+  <!-- Мелкие искры вокруг звезды -->
+  <g id="ogm-mascot-sparkles" fill="#F4D08E">
+    <use href="#ogm-mascot-sparkle" transform="translate(15 233) scale(0.58)" opacity="0.9"/>
+    <use href="#ogm-mascot-sparkle" transform="translate(96 236) scale(0.55)" opacity="0.85"/>
+    <use href="#ogm-mascot-sparkle" transform="translate(22 301) scale(0.42)" opacity="0.75"/>
+    <use href="#ogm-mascot-sparkle" transform="translate(344 132) scale(0.5)" opacity="0.7"/>
+  </g>
+  </g>
+
+  <!-- Знак бренда в левом верхнем углу -->
+  <g id="ogLogo" transform="translate(82 38) scale(0.6042)">
+<defs>
+    <radialGradient id="ogl-logo-ballCocoa" cx="34%" cy="27%" r="84%">
+      <stop offset="0" stop-color="#8E502D"/>
+      <stop offset="0.3" stop-color="#5A2E1B"/>
+      <stop offset="0.68" stop-color="#3B1E12"/>
+      <stop offset="1" stop-color="#1F0F09"/>
+    </radialGradient>
+
+    <linearGradient id="ogl-logo-goldRim" gradientUnits="userSpaceOnUse" x1="16" y1="22" x2="80" y2="86">
+      <stop offset="0" stop-color="#FFF2CD"/>
+      <stop offset="0.28" stop-color="#E8B56B"/>
+      <stop offset="0.58" stop-color="#C98F45"/>
+      <stop offset="0.82" stop-color="#E8B56B"/>
+      <stop offset="1" stop-color="#B77B33"/>
+    </linearGradient>
+
+    <linearGradient id="ogl-logo-capGold" gradientUnits="userSpaceOnUse" x1="38" y1="10" x2="58" y2="23">
+      <stop offset="0" stop-color="#FFF3D2"/>
+      <stop offset="0.4" stop-color="#E8B56B"/>
+      <stop offset="0.8" stop-color="#C98F45"/>
+      <stop offset="1" stop-color="#A66B2B"/>
+    </linearGradient>
+
+    <linearGradient id="ogl-logo-letterCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFEF9"/>
+      <stop offset="0.5" stop-color="#FFF3DF"/>
+      <stop offset="1" stop-color="#EBCB99"/>
+    </linearGradient>
+
+    <radialGradient id="ogl-logo-glaze" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FFE9CC" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#FFE9CC" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Четырёхлучевая звезда -->
+    <path id="ogl-logo-star4" d="M0 -6 C0.9 -2.2 2.2 -0.9 6 0 C2.2 0.9 0.9 2.2 0 6 C-0.9 2.2 -2.2 0.9 -6 0 C-2.2 -0.9 -0.9 -2.2 0 -6 Z"/>
+
+    <!-- Вензель «Р»: собственная антиквенная форма, не зависит от шрифтов -->
+    <path id="ogl-logo-letterP" fill-rule="evenodd" d="M33.5 25.5 L53.5 25.5 C64.5 25.5 71 31.8 71 39.8 C71 48.2 64.5 54.8 53.8 54.8 L45.5 54.8 L45.5 70.8 C45.5 74.2 46.7 76 49.4 76.4 L54 77 L54 80.5 L32 80.5 L32 77 L35.4 76.4 C37.7 76 38.8 74.2 38.8 70.8 L38.8 32.8 C38.8 30.2 37.8 28.8 35.4 28.3 L33.5 28 Z M45.5 29.8 L45.5 50.6 L53.2 50.6 C59.8 50.6 63.4 46.8 63.4 40.2 C63.4 33.6 59.8 29.8 53.2 29.8 Z"/>
+  </defs>
+
+  <!-- Подвес шара -->
+  <g id="ogl-logo-hanger">
+    <ellipse cx="48" cy="6.8" rx="4.6" ry="5" fill="none" stroke="#6B3F1A" stroke-width="4.2"/>
+    <ellipse cx="48" cy="6.8" rx="4.6" ry="5" fill="none" stroke="url(#ogl-logo-capGold)" stroke-width="2.3"/>
+  </g>
+
+  <!-- Шар -->
+  <g id="ogl-logo-bauble">
+    <!-- тёмная окантовка + шоколадное тело -->
+    <circle cx="48" cy="52" r="34.5" fill="url(#ogl-logo-ballCocoa)" stroke="#6B3F1A" stroke-width="5.6"/>
+    <!-- золотой ободок -->
+    <circle cx="48" cy="52" r="34.5" fill="none" stroke="url(#ogl-logo-goldRim)" stroke-width="3.2"/>
+    <!-- тонкий внутренний кант -->
+    <circle cx="48" cy="52" r="28.6" fill="none" stroke="#E8B56B" stroke-width="1.1" opacity="0.6"/>
+
+    <!-- мягкий глазурный блик -->
+    <ellipse cx="35" cy="31" rx="12" ry="6.5" transform="rotate(-36 35 31)" fill="url(#ogl-logo-glaze)"/>
+    <path d="M23.5 62 C26 71 32 78 41 81.5" fill="none" stroke="#F4E3C8" stroke-width="2.8" stroke-linecap="round" opacity="0.16"/>
+    <circle cx="31.5" cy="29" r="2.2" fill="#FFF1D6" opacity="0.5"/>
+
+    <!-- вензель «Р» с мягкой тенью -->
+    <g transform="translate(5.77 8.04) scale(0.82)">
+      <use href="#ogl-logo-letterP" transform="translate(1.4 1.8)" fill="#160905" opacity="0.45"/>
+      <use href="#ogl-logo-letterP" fill="url(#ogl-logo-letterCream)"/>
+    </g>
+
+    <!-- маленькие звёздочки внутри шара -->
+    <use href="#ogl-logo-star4" transform="translate(28.2 62.5) scale(0.8)" fill="#E8B56B"/>
+    <use href="#ogl-logo-star4" transform="translate(67 64.5) scale(0.55)" fill="#F4E3C8" opacity="0.9"/>
+    <circle cx="68.5" cy="72.5" r="1.35" fill="#E8B56B"/>
+    <circle cx="26.5" cy="52.5" r="1.1" fill="#F4E3C8" opacity="0.7"/>
+  </g>
+
+  <!-- Золотой колпачок -->
+  <g id="ogl-logo-cap">
+    <path d="M42 12 C44 10.4 52 10.4 54 12 L57.2 19.6 C53 22.8 43 22.8 38.8 19.6 Z"
+          fill="url(#ogl-logo-capGold)" stroke="#6B3F1A" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M44.2 13.4 L42.6 20.8 M48 12.6 L48 21.8 M51.8 13.4 L53.4 20.8" fill="none" stroke="#8A5A23" stroke-width="1.15" stroke-linecap="round" opacity="0.65"/>
+    <path d="M43.2 13.2 C45 12.4 48 12.1 50.4 12.4" fill="none" stroke="#FFF6DD" stroke-width="1.5" stroke-linecap="round" opacity="0.85"/>
+  </g>
+
+  <!-- Маленькая снежинка снаружи, для новогоднего настроения -->
+  <g id="ogl-logo-snowflake" transform="translate(14.5 21)" stroke="#F4D08E" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.9">
+    <path d="M0 -5.2 L0 5.2 M-4.5 -2.6 L4.5 2.6 M-4.5 2.6 L4.5 -2.6"/>
+    <path d="M-1.6 -3.2 L0 -2.1 L1.6 -3.2 M-1.6 3.2 L0 2.1 L1.6 3.2" stroke-width="1.1"/>
+  </g>
+  <use href="#ogl-logo-star4" transform="translate(83.5 77.5) scale(0.62)" fill="#E8B56B" opacity="0.9"/>
+  </g>
+
+  <!-- Текстовый блок -->
+  <g id="ogTextBlock" font-family="Georgia, 'Times New Roman', serif">
+    <text x="156" y="73" font-size="15" font-weight="700" letter-spacing="3.4" fill="#E8B56B">РУЧНАЯ РАБОТА · БЕЛЬГИЙСКИЙ ШОКОЛАД</text>
+
+    <g id="ogHeadline" filter="url(#ogTextShadow)">
+      <text x="80" y="202" font-size="94" font-weight="700" fill="#FFF3DF">Семейная</text>
+      <text x="80" y="292" font-size="94" font-weight="700" fill="#FFF3DF">мастерская</text>
+      <text x="80" y="382" font-size="94" font-weight="700" fill="url(#ogTitleGold)">Росс</text>
+    </g>
+
+    <g id="ogDivider">
+      <use href="#ogStar4" transform="translate(90 414) scale(1.15)" fill="#E8B56B"/>
+      <line x1="110" y1="414" x2="392" y2="414" stroke="url(#ogDividerGold)" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="400" cy="414" r="2.2" fill="#E8B56B" opacity="0.75"/>
+    </g>
+
+    <text x="84" y="460" font-size="28" letter-spacing="0.4" fill="#F4E3C8">Новогодние наборы ручной работы</text>
+
+    <g id="ogPriceBadge" filter="url(#ogTextShadow)">
+      <rect x="84" y="498" width="196" height="60" rx="30" fill="url(#ogPriceGold)"/>
+      <rect x="85" y="499" width="194" height="58" rx="29" fill="none" stroke="#FFF6E0" stroke-width="1" opacity="0.55"/>
+      <text x="182" y="539" text-anchor="middle" font-size="32" font-weight="700" fill="#2A130B">от 330 ₽</text>
+    </g>
+
+    <g id="ogYearBadge">
+      <rect x="296" y="498" width="260" height="60" rx="30" fill="#E8B56B" fill-opacity="0.08" stroke="#E8B56B" stroke-width="1.6" stroke-opacity="0.85"/>
+      <text x="426" y="536.5" text-anchor="middle" font-size="25" font-weight="700" letter-spacing="0.4" fill="#FFF3DF">Новый год 2027</text>
+    </g>
+  </g>
+
+  <!-- Передний план: пара искр у звезды маскота -->
+  <g id="ogForegroundSparkles" fill="#F4D08E">
+    <use href="#ogStar4" transform="translate(722 300) scale(0.42)" opacity="0.85"/>
+    <use href="#ogStar4" transform="translate(1148 448) scale(0.4)" opacity="0.7"/>
+  </g>
+</svg>

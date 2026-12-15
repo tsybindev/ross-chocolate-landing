@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Семейная мастерская Росс">
+  <defs>
+    <linearGradient id="favBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4A2515"/>
+      <stop offset="0.5" stop-color="#2F170E"/>
+      <stop offset="1" stop-color="#1B0C07"/>
+    </linearGradient>
+
+    <radialGradient id="favGlow" cx="32%" cy="24%" r="80%">
+      <stop offset="0" stop-color="#E8B56B" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#E8B56B" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#E8B56B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="favGold" gradientUnits="userSpaceOnUse" x1="13" y1="15" x2="52" y2="57">
+      <stop offset="0" stop-color="#FFF1C9"/>
+      <stop offset="0.35" stop-color="#E8B56B"/>
+      <stop offset="0.7" stop-color="#C98F45"/>
+      <stop offset="1" stop-color="#EDBB73"/>
+    </linearGradient>
+
+    <radialGradient id="favBall" cx="34%" cy="28%" r="82%">
+      <stop offset="0" stop-color="#7C4426"/>
+      <stop offset="0.42" stop-color="#4A2415"/>
+      <stop offset="1" stop-color="#1E0E08"/>
+    </radialGradient>
+
+    <linearGradient id="favLetter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#FFF3DF"/>
+      <stop offset="1" stop-color="#EFD3A6"/>
+    </linearGradient>
+
+    <path id="favLetterP" fill-rule="evenodd" d="M33.5 25.5 L53.5 25.5 C64.5 25.5 71 31.8 71 39.8 C71 48.2 64.5 54.8 53.8 54.8 L45.5 54.8 L45.5 70.8 C45.5 74.2 46.7 76 49.4 76.4 L54 77 L54 80.5 L32 80.5 L32 77 L35.4 76.4 C37.7 76 38.8 74.2 38.8 70.8 L38.8 32.8 C38.8 30.2 37.8 28.8 35.4 28.3 L33.5 28 Z M45.5 29.8 L45.5 50.6 L53.2 50.6 C59.8 50.6 63.4 46.8 63.4 40.2 C63.4 33.6 59.8 29.8 53.2 29.8 Z"/>
+  </defs>
+
+  <!-- Тёмный скруглённый квадрат -->
+  <rect width="64" height="64" rx="14" fill="url(#favBg)"/>
+  <rect width="64" height="64" rx="14" fill="url(#favGlow)"/>
+  <rect x="2.2" y="2.2" width="59.6" height="59.6" rx="12.2" fill="none" stroke="#E8B56B" stroke-width="1.1" opacity="0.4"/>
+
+  <!-- Подвес и колпачок -->
+  <ellipse cx="32" cy="5.6" rx="2.7" ry="3.1" fill="none" stroke="url(#favGold)" stroke-width="1.9"/>
+  <path d="M27.5 9.2 C29 8.1 35 8.1 36.5 9.2 L38.4 13.4 C35.5 15.2 28.5 15.2 25.6 13.4 Z"
+        fill="url(#favGold)" stroke="#6B3F1A" stroke-width="1.4" stroke-linejoin="round"/>
+
+  <!-- Шар с золотым ободком -->
+  <circle cx="32" cy="35" r="21.5" fill="url(#favBall)" stroke="#6B3F1A" stroke-width="4.6"/>
+  <circle cx="32" cy="35" r="21.5" fill="none" stroke="url(#favGold)" stroke-width="2.9"/>
+  <circle cx="32" cy="35" r="17.3" fill="none" stroke="#E8B56B" stroke-width="0.9" opacity="0.55"/>
+
+  <!-- Блик глазури -->
+  <path d="M17.2 30.5 C19.2 23.2 25 18.4 32.4 17.5" fill="none" stroke="#FFE9CC" stroke-width="2.4" stroke-linecap="round" opacity="0.32"/>
+
+  <!-- Крупный вензель «Р» -->
+  <g transform="translate(2.13 4.46) scale(0.58)">
+    <use href="#favLetterP" transform="translate(1.8 2.2)" fill="#120704" opacity="0.55"/>
+    <use href="#favLetterP" fill="url(#favLetter)"/>
+  </g>
+
+  <!-- Маленькая золотая звёздочка -->
+  <path d="M46.4 42.6 C46.8 44.6 47.6 45.4 49.6 45.8 C47.6 46.2 46.8 47 46.4 49 C46 47 45.2 46.2 43.2 45.8 C45.2 45.4 46 44.6 46.4 42.6 Z" fill="#E8B56B"/>
+</svg>
