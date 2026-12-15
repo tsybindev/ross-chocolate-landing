@@ -13,6 +13,8 @@ css/
 js/
 assets/
 .nojekyll          (нужен только для GitHub Pages, чтобы не подключался Jekyll)
+robots.txt
+sitemap.xml
 ```
 
 Папки `img/` (исходники фото), `docs/`, `content/`, `src/`, `node_modules/`, `.tmp/`, `package.json` для работы сайта не нужны. Их можно не загружать на хостинг, но в репозитории они полезны для поддержки проекта.
@@ -30,7 +32,7 @@ assets/
    `https://tsybindev.github.io/ross-chocolate-landing/`
 4. Проверить, что в настройках Pages не включён Jekyll (файл `.nojekyll` уже лежит в корне).
 
-Если репозиторий переименовать, адрес Pages изменится.
+**Важно:** мета-теги `canonical`, `og:url`, `og:image`, `twitter:image`, а также `robots.txt` и `sitemap.xml` уже настроены на ожидаемый адрес `https://tsybindev.github.io/ross-chocolate-landing/`. Если репозиторий переименовать или подключить свой домен, замените этот базовый адрес в `index.html`, `robots.txt` и `sitemap.xml`.
 
 ## Вариант 2. Cloudflare Pages / Netlify / Vercel (приватный репозиторий)
 
@@ -46,18 +48,16 @@ assets/
 
 Скопировать `index.html`, `css/`, `js/`, `assets/` в корень сайта (например, `/var/www/ross-chocolate/`). Никаких rewrite-правил не требуется: это одна HTML-страница с якорями.
 
-## После публикации: что обновить
+## После публикации: что проверить и обновить
 
-1. **Абсолютные URL для соцсетей.** Сейчас в `index.html` мета-теги `og:image` и `twitter:image` указывают на относительный путь `assets/og-cover.jpg`. Для корректного превью в ВКонтакте и Telegram лучше прописать абсолютный адрес:
+1. **Адрес сайта.** Для ожидаемого адреса GitHub Pages (`https://tsybindev.github.io/ross-chocolate-landing/`) абсолютные URL для соцсетей и поисковиков уже прописаны в `index.html`:
    ```html
-   <meta property="og:image" content="https://ваш-домен/assets/og-cover.jpg">
-   <meta name="twitter:image" content="https://ваш-домен/assets/og-cover.jpg">
+   <link rel="canonical" href="https://tsybindev.github.io/ross-chocolate-landing/">
+   <meta property="og:url" content="https://tsybindev.github.io/ross-chocolate-landing/">
+   <meta property="og:image" content="https://tsybindev.github.io/ross-chocolate-landing/assets/og-cover.jpg">
+   <meta name="twitter:image" content="https://tsybindev.github.io/ross-chocolate-landing/assets/og-cover.jpg">
    ```
-   Также стоит добавить:
-   ```html
-   <link rel="canonical" href="https://ваш-домен/">
-   <meta property="og:url" content="https://ваш-домен/">
-   ```
+   Если сайт будет на другом домене или репозиторий переименуют, замените этот базовый URL в `index.html`, `robots.txt` и `sitemap.xml`.
 2. **Проверить превью ссылки** в Telegram и ВКонтакте (обложка `assets/og-cover.jpg`, 1200×630).
 3. **Telegram.** Когда появится ссылка на канал/чат, вставьте её в `js/main.js`:
    ```js
@@ -87,6 +87,5 @@ npm run build:hero
 - [ ] На телефоне и компьютере работают меню, фильтры, карточки «Подробнее», FAQ и кнопки «Заказать в VK».
 - [ ] Все 9 наборов на месте, цены совпадают с `content/sets.json`.
 - [ ] Ссылки ВКонтакте открываются, ведут в нужное сообщество.
-- [ ] После публикации обновлены `og:image`, `og:url`, `canonical` (см. выше).
+- [ ] Если адрес сайта отличается от `https://tsybindev.github.io/ross-chocolate-landing/`, обновлены `canonical`, `og:url`, `og:image`, `twitter:image`, `robots.txt`, `sitemap.xml`.
 - [ ] Проверено превью ссылки в мессенджерах.
-

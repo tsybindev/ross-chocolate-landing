@@ -573,6 +573,12 @@
       previous = current;
     }
     var totalLength = lengths[SAMPLES] || 1;
+    // Точная длина контура в пользовательских единицах SVG. Прогресс рисуем
+    // в тех же единицах (без non-scaling-stroke), иначе dash-паттерн
+    // «рассыпается» при другом соотношении сторон сцены.
+    var exactLength = pathProgress ? pathProgress.getTotalLength() : totalLength;
+    if (!exactLength) exactLength = totalLength;
+    var progressGap = exactLength * 1.1;
 
     function lengthAt(t) {
       var position = clamp(t, 0, 1) * SAMPLES;
@@ -587,7 +593,7 @@
     var bubbleTimer = 0;
 
     if (pathProgress) {
-      pathProgress.style.strokeDasharray = '0 ' + totalLength.toFixed(2);
+      pathProgress.style.strokeDasharray = '0 ' + progressGap.toFixed(2);
       pathProgress.style.strokeDashoffset = '0';
     }
 
@@ -660,9 +666,9 @@
       mascot.style.setProperty('--rot', angle.toFixed(2) + 'deg');
 
       if (pathProgress) {
-        var shown = lengthAt(t);
+        var shown = (lengthAt(t) / totalLength) * exactLength;
         pathProgress.style.strokeDasharray =
-          shown.toFixed(2) + ' ' + totalLength.toFixed(2);
+          shown.toFixed(2) + ' ' + progressGap.toFixed(2);
         pathProgress.style.strokeDashoffset = '0';
       }
 
@@ -902,9 +908,11 @@
     var caption = $('.hero__stage-caption');
 
     function sync() {
-      stage.classList.toggle('is-ready', canvas.classList.contains('is-ready'));
+      var fallback = canvas.classList.contains('is-fallback');
+      stage.classList.toggle('is-ready', canvas.classList.contains('is-ready') && !fallback);
+      stage.classList.toggle('is-fallback', fallback);
       if (caption) {
-        caption.textContent = canvas.classList.contains('is-fallback')
+        caption.textContent = fallback
           ? 'Новогодний набор ручной работы'
           : 'Шоколадный ёлочный шар ручной работы';
       }
@@ -918,8 +926,9 @@
     }
     sync();
 
-    // 3D-сцена — прогрессивное улучшение: подгружаем бандл после загрузки
-    // страницы, чтобы не конкурировать с герой-фото и шрифтами.
+    // 3D-сцена — прогрессивное улучшение: бандл грузится асинхронно сразу
+    // после инициализации. Пока он в пути, показываем лоадер; если WebGL
+    // или скрипт недоступны — остаётся fallback-фото.
     function loadScene() {
       if (window.RossHeroScene || doc.querySelector('script[data-hero-scene]')) {
         return;
@@ -935,19 +944,7 @@
       doc.body.appendChild(script);
     }
 
-    function scheduleScene() {
-      if ('requestIdleCallback' in window) {
-        window.requestIdleCallback(loadScene, { timeout: 1400 });
-      } else {
-        window.setTimeout(loadScene, 400);
-      }
-    }
-
-    if (doc.readyState === 'complete') {
-      scheduleScene();
-    } else {
-      window.addEventListener('load', scheduleScene, { once: true });
-    }
+    window.setTimeout(loadScene, 0);
   }
 
   /* ---------- 13. Первый экран ---------- */

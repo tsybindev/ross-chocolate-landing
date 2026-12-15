@@ -1101,6 +1101,7 @@ ol {
   position: absolute;
   top: 50%;
   left: 50%;
+  z-index: 0;
   width: 74%;
   aspect-ratio: 1 / 1;
   object-fit: cover;
@@ -1110,17 +1111,79 @@ ol {
     0 40px 90px -30px rgba(0, 0, 0, 0.75),
     0 0 0 12px rgba(231, 182, 109, 0.06);
   transform: translate(-50%, -50%);
-  opacity: 0.92;
-  transition: opacity 0.8s ease;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.8s ease, visibility 0.8s ease;
   filter: saturate(1.05) contrast(1.03);
 }
 
-.hero__stage:has(.hero__canvas.is-ready) .hero__fallback {
-  opacity: 0;
+html:not(.js) .hero__fallback {
+  opacity: 0.92;
+  visibility: visible;
+}
+
+.js .hero__stage.is-fallback .hero__fallback {
+  opacity: 0.92;
+  visibility: visible;
 }
 
 .hero__stage.is-ready .hero__fallback {
   opacity: 0;
+  visibility: hidden;
+}
+
+/* Пока 3D-сцена грузится, вместо фото показываем аккуратный лоадер */
+.hero__loader {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: none;
+  place-items: center;
+  pointer-events: none;
+}
+
+.js .hero__loader {
+  display: grid;
+}
+
+.hero__stage.is-ready .hero__loader,
+.hero__stage.is-fallback .hero__loader {
+  display: none;
+}
+
+.hero__loader-ring {
+  position: relative;
+  display: block;
+  width: 58%;
+  aspect-ratio: 1 / 1;
+  border: 1px solid rgba(231, 182, 109, 0.2);
+  border-top-color: var(--c-gold-300);
+  border-right-color: rgba(231, 182, 109, 0.65);
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 42% 36%, rgba(255, 208, 142, 0.16), transparent 58%),
+    radial-gradient(circle at 60% 68%, rgba(194, 46, 56, 0.2), transparent 62%);
+  box-shadow:
+    inset 0 0 70px rgba(231, 182, 109, 0.1),
+    0 0 80px rgba(231, 182, 109, 0.12);
+  animation: spin-slow 2.6s linear infinite;
+}
+
+.hero__loader-ring::before {
+  content: "";
+  position: absolute;
+  inset: 9%;
+  border: 1px dashed rgba(231, 182, 109, 0.24);
+  border-radius: 50%;
+}
+
+.hero__loader-mark {
+  position: absolute;
+  width: clamp(64px, 17%, 92px);
+  height: auto;
+  opacity: 0.9;
+  filter: drop-shadow(0 14px 24px rgba(231, 182, 109, 0.28));
+  animation: loader-pulse 2.2s ease-in-out infinite;
 }
 
 .hero__canvas {
@@ -1130,7 +1193,7 @@ ol {
   width: 100%;
   height: 100%;
   opacity: 0;
-  transition: opacity 1.1s ease;
+  transition: opacity 0.6s ease;
   touch-action: pan-y;
 }
 
@@ -1274,6 +1337,18 @@ ol {
   to {
     opacity: 1;
     transform: scale(1.06);
+  }
+}
+
+@keyframes loader-pulse {
+  0%,
+  100% {
+    opacity: 0.7;
+    transform: scale(0.96);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.03);
   }
 }
 
@@ -2738,7 +2813,7 @@ ol {
 .journey__path-base {
   fill: none;
   stroke: rgba(231, 182, 109, 0.34);
-  stroke-width: 2;
+  stroke-width: 1.7;
   stroke-dasharray: 2 9;
   stroke-linecap: round;
 }
@@ -2746,7 +2821,7 @@ ol {
 .journey__path-progress {
   fill: none;
   stroke: var(--c-gold-400);
-  stroke-width: 2.6;
+  stroke-width: 2.1;
   stroke-linecap: round;
   filter: drop-shadow(0 0 6px rgba(231, 182, 109, 0.55));
 }
